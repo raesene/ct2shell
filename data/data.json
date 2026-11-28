@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T21:30:19Z",
+ "generated_at": "2026-11-28T21:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 85652,
-  "last_log_update": "2026-11-28T21:30:09.545322759Z",
+  "total_lag": 97024,
+  "last_log_update": "2026-11-28T21:45:09.648226202Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -4791,6 +4791,23 @@
    "detection_delay_sec": 3.256266984,
    "registered_at": "2026-11-28T20:37:54Z",
    "registrar": "Cloudflare, Inc.",
+   "verdict": "new"
+  },
+  {
+   "domain": "deeznuts2shell.com",
+   "label": "deeznuts2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-11-28T21:38:27.156212646Z",
+   "names": [
+    "www.deeznuts2shell.com"
+   ],
+   "log": "IPng Networks Gouda2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 1.8702126460000001,
+   "registered_at": "2026-11-18T19:45:27Z",
+   "registrar": "NameCheap, Inc.",
    "verdict": "new"
   }
  ]
