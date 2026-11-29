@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T23:01:19Z",
+ "generated_at": "2026-11-29T23:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 1600139,
-  "last_log_update": "2026-11-29T23:01:09.624166786Z",
+  "total_lag": 823516,
+  "last_log_update": "2026-11-29T23:15:09.638632638Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -4986,6 +4986,24 @@
    "detection_delay_sec": 8.265109029,
    "registered_at": "2026-11-17T23:42:34Z",
    "registrar": "GoDaddy.com, LLC",
+   "verdict": "new"
+  },
+  {
+   "domain": "aleks2shell.com",
+   "label": "aleks2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-11-29T23:00:33.502727901Z",
+   "names": [
+    "aleks2shell.com",
+    "www.aleks2shell.com"
+   ],
+   "log": "Let's Encrypt Willow2027h1",
+   "issuer": "Amazon Amazon RSA 2048 S22",
+   "detection_delay_sec": 1.971727901,
+   "registered_at": "2026-11-29T22:22:52Z",
+   "registrar": "PDR Ltd. d/b/a PublicDomainRegistry.com",
    "verdict": "new"
   }
  ]
