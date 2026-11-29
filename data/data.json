@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T04:00:19Z",
+ "generated_at": "2026-11-29T04:15:18Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 1950531,
-  "last_log_update": "2026-11-29T04:00:09.617463413Z",
+  "total_lag": 1666821,
+  "last_log_update": "2026-11-29T04:15:09.634202538Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -4862,6 +4862,25 @@
    "registered_at": "2026-11-29T00:06:33.359Z",
    "registrar": "Cloudflare, Inc",
    "verdict": "new"
+  },
+  {
+   "domain": "php2shell.top",
+   "label": "php2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "top",
+   "hosted": false,
+   "first_seen": "2026-11-29T03:57:07.2863636Z",
+   "names": [
+    "php2shell.top",
+    "www.php2shell.top"
+   ],
+   "log": "Geomys Tuscolo2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 2.7483636000000002,
+   "registered_at": "2026-10-23T16:36:21Z",
+   "registrar": "阿里云计算有限公司",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
   }
  ]
 }
