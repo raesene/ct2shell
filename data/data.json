@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T00:00:19Z",
+ "generated_at": "2026-11-29T00:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 990833,
-  "last_log_update": "2026-11-29T00:00:09.663401381Z",
+  "total_lag": 502394,
+  "last_log_update": "2026-11-29T00:15:09.662500867Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -4824,6 +4824,24 @@
    "issuer": "Let's Encrypt YE2",
    "detection_delay_sec": 2.823727791,
    "registered_at": "2026-11-18T16:23:29Z",
+   "registrar": "NameCheap, Inc.",
+   "verdict": "new"
+  },
+  {
+   "domain": "exe2shell.com",
+   "label": "exe2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-11-29T00:00:14.53831622Z",
+   "names": [
+    "*.exe2shell.com",
+    "exe2shell.com"
+   ],
+   "log": "Geomys Tuscolo2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 4.40031622,
+   "registered_at": "2026-11-26T16:49:36Z",
    "registrar": "NameCheap, Inc.",
    "verdict": "new"
   }
