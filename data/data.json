@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T12:45:19Z",
+ "generated_at": "2026-11-29T13:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 1637362,
-  "last_log_update": "2026-11-29T12:45:09.586209961Z",
+  "total_lag": 2143645,
+  "last_log_update": "2026-11-29T13:00:09.659384627Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -4881,6 +4881,23 @@
    "registrar": "阿里云计算有限公司",
    "crtsh_cert_count": 0,
    "verdict": "dormant"
+  },
+  {
+   "domain": "openldap2shell.com",
+   "label": "openldap2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-11-29T12:54:51.613099491Z",
+   "names": [
+    "www.openldap2shell.com"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 2.947099491,
+   "registered_at": "2026-11-17T01:22:20Z",
+   "registrar": "NameCheap, Inc.",
+   "verdict": "new"
   }
  ]
 }
