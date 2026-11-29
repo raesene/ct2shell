@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T00:30:19Z",
+ "generated_at": "2026-11-29T00:46:18Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 570247,
-  "last_log_update": "2026-11-29T00:30:09.628063293Z",
+  "total_lag": 635294,
+  "last_log_update": "2026-11-29T00:46:09.643627529Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -4843,6 +4843,24 @@
    "detection_delay_sec": 4.40031622,
    "registered_at": "2026-11-26T16:49:36Z",
    "registrar": "NameCheap, Inc.",
+   "verdict": "new"
+  },
+  {
+   "domain": "2shell.fyi",
+   "label": "2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "fyi",
+   "hosted": false,
+   "first_seen": "2026-11-29T00:39:28.268936392Z",
+   "names": [
+    "*.2shell.fyi",
+    "2shell.fyi"
+   ],
+   "log": "IPng Networks Gouda2027h1",
+   "issuer": "SSL Corporation Cloudflare TLS Issuing ECC CA 4",
+   "detection_delay_sec": 0.982936392,
+   "registered_at": "2026-11-29T00:06:33.359Z",
+   "registrar": "Cloudflare, Inc",
    "verdict": "new"
   }
  ]
