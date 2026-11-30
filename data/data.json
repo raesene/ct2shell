@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T08:45:18Z",
+ "generated_at": "2026-11-30T09:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 75347,
-  "last_log_update": "2026-11-30T08:45:09.658079769Z",
+  "total_lag": 584227,
+  "last_log_update": "2026-11-30T09:00:09.629674955Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -5094,6 +5094,23 @@
    "detection_delay_sec": 2.518410689,
    "registered_at": "2026-11-30T07:17:54Z",
    "registrar": "Cloudflare, Inc.",
+   "verdict": "new"
+  },
+  {
+   "domain": "ntp2shell.com",
+   "label": "ntp2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-11-30T08:55:06.24793819Z",
+   "names": [
+    "www.ntp2shell.com"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 1.3369381900000001,
+   "registered_at": "2026-11-21T19:38:38Z",
+   "registrar": "NameCheap, Inc.",
    "verdict": "new"
   }
  ]
