@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T02:01:19Z",
+ "generated_at": "2026-11-30T02:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 441029,
-  "last_log_update": "2026-11-30T02:01:09.65166396Z",
+  "total_lag": 48613,
+  "last_log_update": "2026-11-30T02:15:09.647172913Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -5039,6 +5039,23 @@
    "issuer": "Let's Encrypt YE2",
    "detection_delay_sec": 2.385981195,
    "registered_at": "2026-11-18T14:22:18Z",
+   "registrar": "NameCheap, Inc.",
+   "verdict": "new"
+  },
+  {
+   "domain": "k3s2shell.com",
+   "label": "k3s2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-11-30T02:02:16.044045501Z",
+   "names": [
+    "www.k3s2shell.com"
+   ],
+   "log": "Let's Encrypt Willow2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 2.513045501,
+   "registered_at": "2026-11-20T02:45:27Z",
    "registrar": "NameCheap, Inc.",
    "verdict": "new"
   }
