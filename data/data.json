@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T13:45:19Z",
+ "generated_at": "2026-11-30T14:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 63234,
-  "last_log_update": "2026-11-30T13:45:09.584775744Z",
+  "total_lag": 635300,
+  "last_log_update": "2026-11-30T14:00:09.648907172Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -5165,6 +5165,24 @@
    "registered_at": "2026-11-12T10:26:50Z",
    "registrar": "GMO Internet Group, Inc. d/b/a Onamae.com",
    "verdict": "new"
+  },
+  {
+   "domain": "h4shell.workers.dev",
+   "label": "h4shell",
+   "matched_suffix": "4shell",
+   "public_suffix": "workers.dev",
+   "hosted": true,
+   "first_seen": "2026-11-30T13:52:19.958721802Z",
+   "names": [
+    "*.h4shell.workers.dev",
+    "h4shell.workers.dev"
+   ],
+   "log": "Let's Encrypt Sycamore2027h1",
+   "issuer": "Google Trust Services WE1",
+   "detection_delay_sec": 3.034721802,
+   "crtsh_cert_count": 11,
+   "crtsh_earliest_not_before": "2025-12-11T00:00:00Z",
+   "verdict": "existing"
   }
  ]
 }
