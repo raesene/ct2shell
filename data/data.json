@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T15:15:19Z",
+ "generated_at": "2026-11-30T15:30:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 248207,
-  "last_log_update": "2026-11-30T15:15:09.647069099Z",
+  "total_lag": 182046,
+  "last_log_update": "2026-11-30T15:30:09.61592622Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -5182,6 +5182,24 @@
    "detection_delay_sec": 3.034721802,
    "crtsh_cert_count": 11,
    "crtsh_earliest_not_before": "2025-12-11T00:00:00Z",
+   "verdict": "existing"
+  },
+  {
+   "domain": "null2root.workers.dev",
+   "label": "null2root",
+   "matched_suffix": "2root",
+   "public_suffix": "workers.dev",
+   "hosted": true,
+   "first_seen": "2026-11-30T15:16:24.812086066Z",
+   "names": [
+    "*.null2root.workers.dev",
+    "null2root.workers.dev"
+   ],
+   "log": "Let's Encrypt Willow2027h1",
+   "issuer": "Google Trust Services WE1",
+   "detection_delay_sec": 2.280086066,
+   "crtsh_cert_count": 115,
+   "crtsh_earliest_not_before": "2021-09-08T00:00:00Z",
    "verdict": "existing"
   }
  ]
