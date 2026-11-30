@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T23:30:19Z",
+ "generated_at": "2026-11-30T23:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 271650,
-  "last_log_update": "2026-11-30T23:30:09.65940989Z",
+  "total_lag": 156091,
+  "last_log_update": "2026-11-30T23:45:09.657331272Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -5236,6 +5236,39 @@
    "registered_at": "2026-11-30T21:54:12Z",
    "registrar": "Cloudflare, Inc.",
    "verdict": "new"
+  },
+  {
+   "domain": "tcp2shell.ai",
+   "label": "tcp2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "ai",
+   "hosted": false,
+   "first_seen": "2026-11-30T23:30:48.153943766Z",
+   "names": [
+    "tcp2shell.ai"
+   ],
+   "log": "DigiCert Wyvern2027h1",
+   "issuer": "Gandi SAS GandiCert",
+   "detection_delay_sec": 2.8039437659999997,
+   "registered_at": "2026-11-24T16:54:45.104Z",
+   "registrar": "Gandi SAS",
+   "verdict": "new"
+  },
+  {
+   "domain": "math2shell.io",
+   "label": "math2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "io",
+   "hosted": false,
+   "first_seen": "2026-11-30T23:38:47.291373958Z",
+   "names": [
+    "math2shell.io"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Gandi SAS GandiCert",
+   "detection_delay_sec": 1.703373958,
+   "crtsh_cert_count": 0,
+   "verdict": "likely_new"
   }
  ]
 }
