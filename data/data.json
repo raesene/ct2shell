@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T20:31:19Z",
+ "generated_at": "2026-12-01T20:46:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 267289,
-  "last_log_update": "2026-12-01T20:31:09.634918264Z",
+  "total_lag": 156314,
+  "last_log_update": "2026-12-01T20:46:09.578050069Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -5554,6 +5554,23 @@
    "crtsh_cert_count": 158,
    "crtsh_earliest_not_before": "2023-03-04T06:56:38Z",
    "verdict": "existing"
+  },
+  {
+   "domain": "pumpit2shell.com",
+   "label": "pumpit2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-01T20:41:57.916007629Z",
+   "names": [
+    "pumpit2shell.com"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 1.8010076289999999,
+   "registered_at": "2026-12-01T20:09:44Z",
+   "registrar": "OVH sas",
+   "verdict": "new"
   }
  ]
 }
