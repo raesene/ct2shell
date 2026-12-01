@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T19:30:19Z",
+ "generated_at": "2026-12-01T19:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 232016,
-  "last_log_update": "2026-12-01T19:30:09.647533902Z",
+  "total_lag": 159605,
+  "last_log_update": "2026-12-01T19:45:09.652991186Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -5534,6 +5534,25 @@
    "registrar": "Cloudflare, Inc.",
    "crtsh_cert_count": 612,
    "crtsh_earliest_not_before": "2014-07-27T00:00:00Z",
+   "verdict": "existing"
+  },
+  {
+   "domain": "52shell.ltd",
+   "label": "52shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "ltd",
+   "hosted": false,
+   "first_seen": "2026-12-01T19:31:05.707312112Z",
+   "names": [
+    "xx.52shell.ltd"
+   ],
+   "log": "Geomys Tuscolo2027h1",
+   "issuer": "Let's Encrypt YR2",
+   "detection_delay_sec": 1.5153121120000002,
+   "registered_at": "2021-05-10T07:38:20.636Z",
+   "registrar": "Alibaba Cloud Computing Ltd. d/b/a HiChina (www.net.cn)",
+   "crtsh_cert_count": 158,
+   "crtsh_earliest_not_before": "2023-03-04T06:56:38Z",
    "verdict": "existing"
   }
  ]
