@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T13:15:19Z",
+ "generated_at": "2026-12-01T13:30:18Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 123594,
-  "last_log_update": "2026-12-01T13:15:09.660266684Z",
+  "total_lag": 165750,
+  "last_log_update": "2026-12-01T13:30:09.596969503Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -5428,6 +5428,24 @@
    "registered_at": "2026-12-01T09:52:02Z",
    "registrar": "DNC Holdings, Inc.",
    "verdict": "new"
+  },
+  {
+   "domain": "yourmom2root.pages.dev",
+   "label": "yourmom2root",
+   "matched_suffix": "2root",
+   "public_suffix": "pages.dev",
+   "hosted": true,
+   "first_seen": "2026-12-01T13:21:22.516952317Z",
+   "names": [
+    "*.yourmom2root.pages.dev",
+    "yourmom2root.pages.dev"
+   ],
+   "log": "GoDaddy Aquamarine2027h1",
+   "issuer": "Google Trust Services WE1",
+   "detection_delay_sec": 1.814952317,
+   "verdict": "bulk",
+   "base_verdict": "unknown",
+   "bulk_group_size": 3
   }
  ]
 }
