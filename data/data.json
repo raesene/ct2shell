@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T11:15:19Z",
+ "generated_at": "2026-12-01T11:30:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 52433,
-  "last_log_update": "2026-12-01T11:15:09.594221215Z",
+  "total_lag": 168909,
+  "last_log_update": "2026-12-01T11:30:09.641759363Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -5374,6 +5374,24 @@
    "detection_delay_sec": 2.623647982,
    "registered_at": "2026-11-18T20:33:04Z",
    "registrar": "Cloudflare, Inc.",
+   "verdict": "new"
+  },
+  {
+   "domain": "martin2shell.com",
+   "label": "martin2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-01T11:18:53.379070677Z",
+   "names": [
+    "*.martin2shell.com",
+    "martin2shell.com"
+   ],
+   "log": "Google PlumbersArms2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 3.300070677,
+   "registered_at": "2026-12-01T11:08:38Z",
+   "registrar": "Realtime Register B.V.",
    "verdict": "new"
   }
  ]
