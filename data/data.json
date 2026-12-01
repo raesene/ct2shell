@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T13:00:19Z",
+ "generated_at": "2026-12-01T13:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 628323,
-  "last_log_update": "2026-12-01T13:00:09.664799819Z",
+  "total_lag": 123594,
+  "last_log_update": "2026-12-01T13:15:09.660266684Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -5392,6 +5392,41 @@
    "detection_delay_sec": 3.300070677,
    "registered_at": "2026-12-01T11:08:38Z",
    "registrar": "Realtime Register B.V.",
+   "verdict": "new"
+  },
+  {
+   "domain": "codesys2shell.com",
+   "label": "codesys2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-01T13:05:38.324713716Z",
+   "names": [
+    "codesys2shell.com"
+   ],
+   "log": "DigiCert Wyvern2027h1",
+   "issuer": "Let's Encrypt YR1",
+   "detection_delay_sec": 3.004713716,
+   "registered_at": "2026-11-26T10:02:17Z",
+   "registrar": "Mesh Digital Limited",
+   "verdict": "new"
+  },
+  {
+   "domain": "joe2shell.com",
+   "label": "joe2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-01T13:08:45.861740744Z",
+   "names": [
+    "joe2shell.com",
+    "www.joe2shell.com"
+   ],
+   "log": "Let's Encrypt Sycamore2027h1",
+   "issuer": "DigiCert\\ RapidSSL G5 TLS RSA4096 SHA384 2022 CA1",
+   "detection_delay_sec": 2.937740744,
+   "registered_at": "2026-12-01T09:52:02Z",
+   "registrar": "DNC Holdings, Inc.",
    "verdict": "new"
   }
  ]
