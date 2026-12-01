@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T23:15:19Z",
+ "generated_at": "2026-12-01T23:30:18Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 79124,
-  "last_log_update": "2026-12-01T23:15:09.656959378Z",
+  "total_lag": 183633,
+  "last_log_update": "2026-12-01T23:30:09.468430522Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -5606,6 +5606,24 @@
    "detection_delay_sec": 2.2928301700000002,
    "registered_at": "2026-12-01T21:33:08.612Z",
    "registrar": "CloudFlare, Inc.",
+   "verdict": "new"
+  },
+  {
+   "domain": "flaw2shell.com",
+   "label": "flaw2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-01T23:25:31.845001638Z",
+   "names": [
+    "flaw2shell.com",
+    "www.flaw2shell.com"
+   ],
+   "log": "Let's Encrypt Sycamore2027h1",
+   "issuer": "Let's Encrypt YR1",
+   "detection_delay_sec": 3.197001638,
+   "registered_at": "2026-12-01T23:16:22Z",
+   "registrar": "GoDaddy.com, LLC",
    "verdict": "new"
   }
  ]
