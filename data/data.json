@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T15:15:19Z",
+ "generated_at": "2026-12-01T15:30:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 91023,
-  "last_log_update": "2026-12-01T15:15:19.523280915Z",
+  "total_lag": 191104,
+  "last_log_update": "2026-12-01T15:30:09.618349673Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -5463,6 +5463,24 @@
    "detection_delay_sec": 1.743169478,
    "registered_at": "2026-12-01T14:25:23Z",
    "registrar": "Cloudflare, Inc.",
+   "verdict": "new"
+  },
+  {
+   "domain": "drama2shell.com",
+   "label": "drama2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-01T15:15:27.890569084Z",
+   "names": [
+    "*.drama2shell.com",
+    "drama2shell.com"
+   ],
+   "log": "Google ParcelYard2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 3.405569084,
+   "registered_at": "2026-12-01T14:57:21Z",
+   "registrar": "OVH sas",
    "verdict": "new"
   }
  ]
