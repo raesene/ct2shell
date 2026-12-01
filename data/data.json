@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T21:30:19Z",
+ "generated_at": "2026-12-01T21:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 204745,
-  "last_log_update": "2026-12-01T21:30:09.598599965Z",
+  "total_lag": 98872,
+  "last_log_update": "2026-12-01T21:45:09.638808951Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -5570,6 +5570,42 @@
    "detection_delay_sec": 1.8010076289999999,
    "registered_at": "2026-12-01T20:09:44Z",
    "registrar": "OVH sas",
+   "verdict": "new"
+  },
+  {
+   "domain": "ass2shell.com",
+   "label": "ass2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-01T21:34:30.435130288Z",
+   "names": [
+    "*.ass2shell.com",
+    "ass2shell.com"
+   ],
+   "log": "IPng Networks Gouda2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 2.642130288,
+   "registered_at": "2026-12-01T20:12:53Z",
+   "registrar": "GoDaddy.com, LLC",
+   "verdict": "new"
+  },
+  {
+   "domain": "x2shell.dev",
+   "label": "x2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "dev",
+   "hosted": false,
+   "first_seen": "2026-12-01T21:35:18.93983017Z",
+   "names": [
+    "*.x2shell.dev",
+    "x2shell.dev"
+   ],
+   "log": "Let's Encrypt Sycamore2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 2.2928301700000002,
+   "registered_at": "2026-12-01T21:33:08.612Z",
+   "registrar": "CloudFlare, Inc.",
    "verdict": "new"
   }
  ]
