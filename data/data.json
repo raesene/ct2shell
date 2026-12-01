@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T09:45:19Z",
+ "generated_at": "2026-12-01T10:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 60977,
-  "last_log_update": "2026-12-01T09:45:09.635574696Z",
+  "total_lag": 614239,
+  "last_log_update": "2026-12-01T10:00:09.656141082Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -5356,6 +5356,24 @@
    "detection_delay_sec": 4.835133137,
    "registered_at": "2026-11-18T20:24:09Z",
    "registrar": "Squarespace Domains LLC",
+   "verdict": "new"
+  },
+  {
+   "domain": "icmp2root.com",
+   "label": "icmp2root",
+   "matched_suffix": "2root",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-01T09:55:56.274647982Z",
+   "names": [
+    "*.icmp2root.com",
+    "icmp2root.com"
+   ],
+   "log": "Google PlumbersArms2027h1",
+   "issuer": "Sectigo Limited Sectigo Public Server Authentication CA DV E36",
+   "detection_delay_sec": 2.623647982,
+   "registered_at": "2026-11-18T20:33:04Z",
+   "registrar": "Cloudflare, Inc.",
    "verdict": "new"
   }
  ]
