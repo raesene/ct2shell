@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T01:45:18Z",
+ "generated_at": "2026-12-02T02:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 63056,
-  "last_log_update": "2026-12-02T01:45:09.565842129Z",
+  "total_lag": 534108,
+  "last_log_update": "2026-12-02T02:00:09.594922576Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -5641,6 +5641,24 @@
    "detection_delay_sec": 4.11404835,
    "registered_at": "2026-11-24T10:28:28Z",
    "registrar": "NameCheap, Inc.",
+   "verdict": "new"
+  },
+  {
+   "domain": "obs2shell.com",
+   "label": "obs2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-02T01:46:28.524951346Z",
+   "names": [
+    "*.obs2shell.com",
+    "obs2shell.com"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Google Trust Services WE1",
+   "detection_delay_sec": 1.8199513459999999,
+   "registered_at": "2026-12-02T01:44:15Z",
+   "registrar": "Cloudflare, Inc.",
    "verdict": "new"
   }
  ]
