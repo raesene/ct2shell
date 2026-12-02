@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T15:15:19Z",
+ "generated_at": "2026-12-02T15:30:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 116251,
-  "last_log_update": "2026-12-02T15:15:09.628997948Z",
+  "total_lag": 196610,
+  "last_log_update": "2026-12-02T15:30:09.664650049Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -5829,6 +5829,23 @@
    "issuer": "GoDaddy.com GoDaddy TLS Intermediate CA DV - R1v1",
    "detection_delay_sec": 83.554531067,
    "registered_at": "2026-12-02T14:47:43.582Z",
+   "registrar": "GoDaddy.com, LLC",
+   "verdict": "new"
+  },
+  {
+   "domain": "django4shell.net",
+   "label": "django4shell",
+   "matched_suffix": "4shell",
+   "public_suffix": "net",
+   "hosted": false,
+   "first_seen": "2026-12-02T15:26:44.909713423Z",
+   "names": [
+    "django4shell.net"
+   ],
+   "log": "GoDaddy Aquamarine2027h1",
+   "issuer": "GoDaddy.com GoDaddy TLS Intermediate CA DV - R1v1",
+   "detection_delay_sec": 3.407713423,
+   "registered_at": "2026-12-02T14:47:43Z",
    "registrar": "GoDaddy.com, LLC",
    "verdict": "new"
   }
