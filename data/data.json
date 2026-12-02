@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T06:45:19Z",
+ "generated_at": "2026-12-02T07:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 129179,
-  "last_log_update": "2026-12-02T06:45:09.650119468Z",
+  "total_lag": 760420,
+  "last_log_update": "2026-12-02T07:00:09.639437121Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -5744,6 +5744,23 @@
    "issuer": "Let's Encrypt YE1",
    "detection_delay_sec": 3.229934053,
    "registered_at": "2026-11-21T20:37:19Z",
+   "registrar": "NameCheap, Inc.",
+   "verdict": "new"
+  },
+  {
+   "domain": "ecdsa2shell.com",
+   "label": "ecdsa2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-02T06:46:42.006187679Z",
+   "names": [
+    "www.ecdsa2shell.com"
+   ],
+   "log": "DigiCert Wyvern2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 2.221187679,
+   "registered_at": "2026-11-20T13:14:42Z",
    "registrar": "NameCheap, Inc.",
    "verdict": "new"
   }
