@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T15:45:19Z",
+ "generated_at": "2026-12-02T16:00:20Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 54514,
-  "last_log_update": "2026-12-02T15:45:09.640712086Z",
+  "total_lag": 599475,
+  "last_log_update": "2026-12-02T16:00:19.619890867Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -5848,6 +5848,25 @@
    "registered_at": "2026-12-02T14:47:43Z",
    "registrar": "GoDaddy.com, LLC",
    "verdict": "new"
+  },
+  {
+   "domain": "r3boot2root.net",
+   "label": "r3boot2root",
+   "matched_suffix": "2root",
+   "public_suffix": "net",
+   "hosted": false,
+   "first_seen": "2026-12-02T15:56:22.892573449Z",
+   "names": [
+    "www.r3boot2root.net"
+   ],
+   "log": "Google ParcelYard2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 1.7395734489999999,
+   "registered_at": "2025-02-23T19:46:35Z",
+   "registrar": "NameCheap, Inc.",
+   "crtsh_cert_count": 3,
+   "crtsh_earliest_not_before": "2025-02-25T00:00:00Z",
+   "verdict": "existing"
   }
  ]
 }
