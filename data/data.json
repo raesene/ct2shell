@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T19:30:19Z",
+ "generated_at": "2026-12-02T19:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 392269,
-  "last_log_update": "2026-12-02T19:30:09.608252843Z",
+  "total_lag": 345100,
+  "last_log_update": "2026-12-02T19:45:09.645407644Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -5921,6 +5921,48 @@
    "registered_at": "2026-12-02T19:15:20Z",
    "registrar": "HOSTINGER operations, UAB",
    "verdict": "new"
+  },
+  {
+   "domain": "n8n2shell.org",
+   "label": "n8n2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "org",
+   "hosted": false,
+   "first_seen": "2026-12-02T19:30:57.920249567Z",
+   "names": [
+    "n8n2shell.org",
+    "www.n8n2shell.org"
+   ],
+   "log": "IPng Networks Gouda2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 1.627249567,
+   "registered_at": "2026-12-02T19:17:24.172Z",
+   "registrar": "HOSTINGER operations, UAB",
+   "verdict": "bulk",
+   "base_verdict": "new",
+   "bulk_group_size": 3,
+   "bulk_registrar": "HOSTINGER operations, UAB"
+  },
+  {
+   "domain": "n8n2shell.online",
+   "label": "n8n2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "online",
+   "hosted": false,
+   "first_seen": "2026-12-02T19:31:04.31487658Z",
+   "names": [
+    "n8n2shell.online",
+    "www.n8n2shell.online"
+   ],
+   "log": "Google ParcelYard2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 3.06087658,
+   "registered_at": "2026-12-02T19:17:23.776Z",
+   "registrar": "HOSTINGER operations, UAB",
+   "verdict": "bulk",
+   "base_verdict": "new",
+   "bulk_group_size": 3,
+   "bulk_registrar": "HOSTINGER operations, UAB"
   }
  ]
 }
