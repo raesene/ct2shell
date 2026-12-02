@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T10:15:19Z",
+ "generated_at": "2026-12-02T10:30:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 333905,
-  "last_log_update": "2026-12-02T10:15:09.615521983Z",
+  "total_lag": 463942,
+  "last_log_update": "2026-12-02T10:30:09.661518622Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -5795,6 +5795,23 @@
    "issuer": "Let's Encrypt YE1",
    "detection_delay_sec": 1.775609079,
    "registered_at": "2026-11-20T13:14:42Z",
+   "registrar": "NameCheap, Inc.",
+   "verdict": "new"
+  },
+  {
+   "domain": "tdsynnex2shell.tech",
+   "label": "tdsynnex2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "tech",
+   "hosted": false,
+   "first_seen": "2026-12-02T10:23:17.243303495Z",
+   "names": [
+    "www.tdsynnex2shell.tech"
+   ],
+   "log": "IPng Networks Gouda2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 3.450303495,
+   "registered_at": "2026-11-30T21:03:42.974Z",
    "registrar": "NameCheap, Inc.",
    "verdict": "new"
   }
