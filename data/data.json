@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T04:00:18Z",
+ "generated_at": "2026-12-02T04:16:18Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 619389,
-  "last_log_update": "2026-12-02T04:00:09.643606643Z",
+  "total_lag": 63283,
+  "last_log_update": "2026-12-02T04:16:09.579124313Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -5728,6 +5728,23 @@
    "detection_delay_sec": 1.19170565,
    "registered_at": "2026-11-24T08:42:48.571Z",
    "registrar": "Spaceship, Inc.",
+   "verdict": "new"
+  },
+  {
+   "domain": "bsides2shell.com",
+   "label": "bsides2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-02T04:13:14.426934053Z",
+   "names": [
+    "www.bsides2shell.com"
+   ],
+   "log": "Google PlumbersArms2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 3.229934053,
+   "registered_at": "2026-11-21T20:37:19Z",
+   "registrar": "NameCheap, Inc.",
    "verdict": "new"
   }
  ]
