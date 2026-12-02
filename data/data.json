@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T23:00:19Z",
+ "generated_at": "2026-12-02T23:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 1044515,
-  "last_log_update": "2026-12-02T23:00:09.65773358Z",
+  "total_lag": 528121,
+  "last_log_update": "2026-12-02T23:15:09.488818687Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -6017,6 +6017,24 @@
    "detection_delay_sec": 1.104110847,
    "registered_at": "2026-12-02T21:07:28Z",
    "registrar": "Squarespace Domains LLC",
+   "verdict": "new"
+  },
+  {
+   "domain": "vk2shell.com",
+   "label": "vk2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-02T23:07:31.054471134Z",
+   "names": [
+    "*.vk2shell.com",
+    "vk2shell.com"
+   ],
+   "log": "Google ParcelYard2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 2.047471134,
+   "registered_at": "2026-12-02T23:02:00Z",
+   "registrar": "Porkbun LLC",
    "verdict": "new"
   }
  ]
