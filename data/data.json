@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T02:00:19Z",
+ "generated_at": "2026-12-02T02:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 534108,
-  "last_log_update": "2026-12-02T02:00:09.594922576Z",
+  "total_lag": 87285,
+  "last_log_update": "2026-12-02T02:15:09.576372115Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -5659,6 +5659,23 @@
    "detection_delay_sec": 1.8199513459999999,
    "registered_at": "2026-12-02T01:44:15Z",
    "registrar": "Cloudflare, Inc.",
+   "verdict": "new"
+  },
+  {
+   "domain": "pipe2shell.com",
+   "label": "pipe2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-02T02:10:58.435259656Z",
+   "names": [
+    "www.pipe2shell.com"
+   ],
+   "log": "IPng Networks Gouda2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 1.642259656,
+   "registered_at": "2026-11-28T19:18:40Z",
+   "registrar": "NameCheap, Inc.",
    "verdict": "new"
   }
  ]
