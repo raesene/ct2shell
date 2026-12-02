@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T15:00:19Z",
+ "generated_at": "2026-12-02T15:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 631971,
-  "last_log_update": "2026-12-02T15:00:09.571992246Z",
+  "total_lag": 116251,
+  "last_log_update": "2026-12-02T15:15:09.628997948Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -5813,6 +5813,23 @@
    "detection_delay_sec": 3.450303495,
    "registered_at": "2026-11-30T21:03:42.974Z",
    "registrar": "NameCheap, Inc.",
+   "verdict": "new"
+  },
+  {
+   "domain": "django4shell.org",
+   "label": "django4shell",
+   "matched_suffix": "4shell",
+   "public_suffix": "org",
+   "hosted": false,
+   "first_seen": "2026-12-02T15:07:08.953531067Z",
+   "names": [
+    "django4shell.org"
+   ],
+   "log": "Sectigo Tiger2027h1",
+   "issuer": "GoDaddy.com GoDaddy TLS Intermediate CA DV - R1v1",
+   "detection_delay_sec": 83.554531067,
+   "registered_at": "2026-12-02T14:47:43.582Z",
+   "registrar": "GoDaddy.com, LLC",
    "verdict": "new"
   }
  ]
