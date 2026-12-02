@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T21:00:19Z",
+ "generated_at": "2026-12-02T21:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 1049285,
-  "last_log_update": "2026-12-02T21:00:09.637541409Z",
+  "total_lag": 359952,
+  "last_log_update": "2026-12-02T21:15:09.604764353Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -6001,6 +6001,23 @@
    "crtsh_cert_count": 77,
    "crtsh_earliest_not_before": "2024-07-15T16:49:01Z",
    "verdict": "existing"
+  },
+  {
+   "domain": "lightbulb2shell.com",
+   "label": "lightbulb2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-02T21:08:39.397110847Z",
+   "names": [
+    "lightbulb2shell.com"
+   ],
+   "log": "IPng Networks Gouda2027h1",
+   "issuer": "Let's Encrypt YR2",
+   "detection_delay_sec": 1.104110847,
+   "registered_at": "2026-12-02T21:07:28Z",
+   "registrar": "Squarespace Domains LLC",
+   "verdict": "new"
   }
  ]
 }
