@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T09:30:18Z",
+ "generated_at": "2026-12-02T09:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 161206,
-  "last_log_update": "2026-12-02T09:30:09.662587544Z",
+  "total_lag": 108771,
+  "last_log_update": "2026-12-02T09:45:09.661109663Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -5778,6 +5778,23 @@
    "issuer": "Let's Encrypt YE2",
    "detection_delay_sec": 2.40858733,
    "registered_at": "2026-11-30T21:03:54.337Z",
+   "registrar": "NameCheap, Inc.",
+   "verdict": "new"
+  },
+  {
+   "domain": "mlkem2shell.com",
+   "label": "mlkem2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-02T09:29:40.533609079Z",
+   "names": [
+    "www.mlkem2shell.com"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 1.775609079,
+   "registered_at": "2026-11-20T13:14:42Z",
    "registrar": "NameCheap, Inc.",
    "verdict": "new"
   }
