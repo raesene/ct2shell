@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T19:45:19Z",
+ "generated_at": "2026-12-02T20:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 345100,
-  "last_log_update": "2026-12-02T19:45:09.645407644Z",
+  "total_lag": 997237,
+  "last_log_update": "2026-12-02T20:00:09.660999609Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -5963,6 +5963,26 @@
    "base_verdict": "new",
    "bulk_group_size": 3,
    "bulk_registrar": "HOSTINGER operations, UAB"
+  },
+  {
+   "domain": "52root.com",
+   "label": "52root",
+   "matched_suffix": "2root",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-02T19:46:37.745904201Z",
+   "names": [
+    "*.52root.com",
+    "52root.com"
+   ],
+   "log": "Let's Encrypt Sycamore2027h1",
+   "issuer": "Google Trust Services WE1",
+   "detection_delay_sec": 1.097904201,
+   "registered_at": "2025-12-06T19:04:25Z",
+   "registrar": "Metaregistrar BV",
+   "crtsh_cert_count": 17,
+   "crtsh_earliest_not_before": "2021-02-09T08:33:09Z",
+   "verdict": "existing"
   }
  ]
 }
