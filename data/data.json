@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T20:00:19Z",
+ "generated_at": "2026-12-02T20:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 997237,
-  "last_log_update": "2026-12-02T20:00:09.660999609Z",
+  "total_lag": 533475,
+  "last_log_update": "2026-12-02T20:15:09.626223723Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -5982,6 +5982,24 @@
    "registrar": "Metaregistrar BV",
    "crtsh_cert_count": 17,
    "crtsh_earliest_not_before": "2021-02-09T08:33:09Z",
+   "verdict": "existing"
+  },
+  {
+   "domain": "bugf12shell.workers.dev",
+   "label": "bugf12shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "workers.dev",
+   "hosted": true,
+   "first_seen": "2026-12-02T20:07:12.141133689Z",
+   "names": [
+    "*.hidden-waterfall-27a2.bugf12shell.workers.dev",
+    "bugf12shell.workers.dev"
+   ],
+   "log": "DigiCert Wyvern2027h1",
+   "issuer": "Google Trust Services WR1",
+   "detection_delay_sec": 1.4941336889999999,
+   "crtsh_cert_count": 77,
+   "crtsh_earliest_not_before": "2024-07-15T16:49:01Z",
    "verdict": "existing"
   }
  ]
