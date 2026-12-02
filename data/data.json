@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T17:15:18Z",
+ "generated_at": "2026-12-02T17:30:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 127218,
-  "last_log_update": "2026-12-02T17:15:09.655601278Z",
+  "total_lag": 168650,
+  "last_log_update": "2026-12-02T17:30:09.618438491Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -5886,6 +5886,23 @@
    "crtsh_cert_count": 3,
    "crtsh_earliest_not_before": "2024-07-27T00:00:00Z",
    "verdict": "existing"
+  },
+  {
+   "domain": "telnet2shell.xyz",
+   "label": "telnet2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "xyz",
+   "hosted": false,
+   "first_seen": "2026-12-02T17:15:22.820592657Z",
+   "names": [
+    "www.telnet2shell.xyz"
+   ],
+   "log": "DigiCert Wyvern2027h1",
+   "issuer": "Google Trust Services WR1",
+   "detection_delay_sec": 1.626592657,
+   "registered_at": "2026-12-02T16:46:08Z",
+   "registrar": "Porkbun LLC",
+   "verdict": "new"
   }
  ]
 }
