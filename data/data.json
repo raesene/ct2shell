@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T01:00:19Z",
+ "generated_at": "2026-12-02T01:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 655113,
-  "last_log_update": "2026-12-02T01:00:09.578480572Z",
+  "total_lag": 112657,
+  "last_log_update": "2026-12-02T01:15:09.664035295Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -5624,6 +5624,23 @@
    "detection_delay_sec": 3.197001638,
    "registered_at": "2026-12-01T23:16:22Z",
    "registrar": "GoDaddy.com, LLC",
+   "verdict": "new"
+  },
+  {
+   "domain": "bro2shell.com",
+   "label": "bro2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-02T01:08:57.20504835Z",
+   "names": [
+    "www.bro2shell.com"
+   ],
+   "log": "Google ParcelYard2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 4.11404835,
+   "registered_at": "2026-11-24T10:28:28Z",
+   "registrar": "NameCheap, Inc.",
    "verdict": "new"
   }
  ]
