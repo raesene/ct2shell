@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T08:45:19Z",
+ "generated_at": "2026-12-03T09:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 124482,
-  "last_log_update": "2026-12-03T08:45:09.66528492Z",
+  "total_lag": 756236,
+  "last_log_update": "2026-12-03T09:00:09.654667886Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -6088,6 +6088,23 @@
    "detection_delay_sec": 3.874944228,
    "registered_at": "2026-11-30T21:03:42Z",
    "registrar": "NameCheap, Inc.",
+   "verdict": "new"
+  },
+  {
+   "domain": "yetanother4shell.com",
+   "label": "yetanother4shell",
+   "matched_suffix": "4shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-03T08:52:30.916396084Z",
+   "names": [
+    "yetanother4shell.com"
+   ],
+   "log": "GoDaddy Aquamarine2027h1",
+   "issuer": "GoDaddy.com GoDaddy TLS Intermediate CA DV - R1v1",
+   "detection_delay_sec": 4.213396084,
+   "registered_at": "2026-12-02T17:19:02Z",
+   "registrar": "GoDaddy.com, LLC",
    "verdict": "new"
   }
  ]
