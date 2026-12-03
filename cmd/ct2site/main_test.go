@@ -1,6 +1,9 @@
 package main
 
 import (
+	"os"
+	"path/filepath"
+	"strings"
 	"testing"
 	"time"
 
@@ -36,5 +39,27 @@ func TestRenderHealth(t *testing.T) {
 		if got := healthy(c.d); got != c.want {
 			t.Errorf("healthy(%v) = %v, want %v", c.d.Monitor.LastLogUpdate, got, c.want)
 		}
+	}
+}
+
+// The long tables are paginated by site/app.js, which finds them by
+// data-paginate and the All table by id (for the filter). Keep the template
+// and the script in step.
+func TestPaginatedTables(t *testing.T) {
+	tmpl, err := os.ReadFile(filepath.Join("..", "..", "site", "templates", "index.html.tmpl"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	js, err := os.ReadFile(filepath.Join("..", "..", "site", "app.js"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	for _, id := range []string{"fresh-table", "all-table"} {
+		if !strings.Contains(string(tmpl), `<table id="`+id+`" data-paginate>`) {
+			t.Errorf("template: table %s is not marked data-paginate", id)
+		}
+	}
+	if !strings.Contains(string(js), `"all-table"`) || !strings.Contains(string(js), "table[data-paginate]") {
+		t.Error("app.js no longer looks up the paginated tables")
 	}
 }

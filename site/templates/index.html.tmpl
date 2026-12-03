@@ -73,11 +73,11 @@
   <h2>Worth a look</h2>
   <p class="lede">New, likely new and dormant domains that did not arrive in a burst, newest first.</p>
   {{if .Fresh}}
-  <div class="scroll"><table>
+  <div class="scroll"><table id="fresh-table" data-paginate>
     <thead><tr><th>First seen</th><th>State</th><th>Domain</th><th>Registered</th><th>Registrar</th><th>Issuer</th><th class="num">Delay</th></tr></thead>
     <tbody>
     {{range .Fresh}}{{$m := marker .Verdict}}
-    <tr><td><time datetime="{{iso .FirstSeen}}">{{ts .FirstSeen}}</time></td><td><b class="m {{$m.Class}}">[{{$m.Word}}]</b></td><td class="dom">{{.Domain}}</td><td>{{if .RegisteredAt}}{{day .RegisteredAt}}{{else if .Hosted}}hosted on {{.PublicSuffix}}{{else}}-{{end}}</td><td>{{or .Registrar "-"}}</td><td>{{.Issuer}}</td><td class="num">{{delay .DelaySec}}</td></tr>
+    <tr data-v="{{.Verdict}}"><td><time datetime="{{iso .FirstSeen}}">{{ts .FirstSeen}}</time></td><td><b class="m {{$m.Class}}">[{{$m.Word}}]</b></td><td class="dom">{{.Domain}}</td><td>{{if .RegisteredAt}}{{day .RegisteredAt}}{{else if .Hosted}}hosted on {{.PublicSuffix}}{{else}}-{{end}}</td><td>{{or .Registrar "-"}}</td><td>{{.Issuer}}</td><td class="num">{{delay .DelaySec}}</td></tr>
     {{end}}
     </tbody>
   </table></div>
@@ -106,7 +106,7 @@
     <label><span>Marker</span><select id="v"><option value="">all</option>{{range .Defs}}{{$m := marker .Verdict}}<option value="{{.Verdict}}">{{$m.Word}}</option>{{end}}</select></label>
     <p class="m muted" id="shown" aria-live="polite"></p>
   </div>
-  <div class="scroll"><table id="all-table">
+  <div class="scroll"><table id="all-table" data-paginate>
     <thead><tr><th>First seen</th><th>State</th><th>Domain</th><th>Registered</th><th>Registrar</th><th>Log</th><th class="num">Burst</th></tr></thead>
     <tbody>
     {{range .All}}{{$m := marker .Verdict}}

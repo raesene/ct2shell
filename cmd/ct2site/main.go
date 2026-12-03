@@ -1,6 +1,7 @@
 // Command ct2site renders the static GitHub Pages site from data.json.
 // The page is complete without JavaScript; site/app.js only moves the lamp,
-// filters the table, and reloads when newer data has been published.
+// filters and paginates the tables, and reloads when newer data has been
+// published.
 package main
 
 import (

@@ -123,7 +123,10 @@ the pattern in `scripts/reclassify_bulk.py`:
   - moves the "lamp" (pointer-following spotlight)
   - shows relative ages
   - filters the All domains table
-  - reloads when `data.json` has a newer `generated_at` (checked every 2 min)
+  - paginates the "Worth a look" and "All domains" tables (25 rows a page,
+    any `table[data-paginate]`); without JS every row is shown
+  - reloads when `data.json` has a newer `generated_at` (checked every 2 min),
+    keeping the reader's page and filter via `sessionStorage`
   - repaints status as `[WARN]` after 45 min without a check-in and `[ERR]` after 2h
 - **Health check:** if the monitor hadn't saved a log position in the 10 minutes
   before a check, the page is rendered `[ERR]` ("monitor not reading logs"),
