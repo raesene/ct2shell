@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T20:30:19Z",
+ "generated_at": "2026-12-04T20:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 291230,
-  "last_log_update": "2026-12-04T20:30:09.664435451Z",
+  "total_lag": 141356,
+  "last_log_update": "2026-12-04T20:45:09.659794782Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -6250,6 +6250,24 @@
    "registered_at": "2026-12-04T17:18:23Z",
    "registrar": "GoDaddy.com, LLC",
    "verdict": "new"
+  },
+  {
+   "domain": "prompt2shell.com",
+   "label": "prompt2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-04T20:26:52.965398577Z",
+   "names": [
+    "www.prompt2shell.com"
+   ],
+   "log": "Microsec Eszigno2027h1",
+   "issuer": "GoDaddy.com GoDaddy TLS Intermediate CA DV - R1v1",
+   "detection_delay_sec": 2.146398577,
+   "registered_at": "2026-10-23T06:27:03Z",
+   "registrar": "GoDaddy.com, LLC",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
   }
  ]
 }
