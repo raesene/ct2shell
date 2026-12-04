@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T09:15:19Z",
+ "generated_at": "2026-12-04T09:30:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 343131,
-  "last_log_update": "2026-12-04T09:15:09.663438397Z",
+  "total_lag": 158763,
+  "last_log_update": "2026-12-04T09:30:09.633310996Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -6162,6 +6162,23 @@
    "crtsh_cert_count": 26,
    "crtsh_earliest_not_before": "2025-02-20T18:36:11Z",
    "verdict": "existing"
+  },
+  {
+   "domain": "24shell.com",
+   "label": "24shell",
+   "matched_suffix": "4shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-04T09:26:58.115784579Z",
+   "names": [
+    "www.24shell.com"
+   ],
+   "log": "IPng Networks Gouda2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 3.321784579,
+   "registered_at": "2026-12-02T22:21:59Z",
+   "registrar": "NameCheap, Inc.",
+   "verdict": "new"
   }
  ]
 }
