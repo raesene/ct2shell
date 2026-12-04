@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T01:00:19Z",
+ "generated_at": "2026-12-04T01:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 758042,
-  "last_log_update": "2026-12-04T01:00:09.419577269Z",
+  "total_lag": 141063,
+  "last_log_update": "2026-12-04T01:15:09.661377025Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -6126,6 +6126,24 @@
    "crtsh_cert_count": 2,
    "crtsh_earliest_not_before": "2026-08-05T08:30:03Z",
    "verdict": "existing"
+  },
+  {
+   "domain": "php4shell.com",
+   "label": "php4shell",
+   "matched_suffix": "4shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-04T00:59:40.122951044Z",
+   "names": [
+    "*.php4shell.com",
+    "php4shell.com"
+   ],
+   "log": "Let's Encrypt Sycamore2027h1",
+   "issuer": "Sectigo Limited Sectigo Public Server Authentication CA DV E36",
+   "detection_delay_sec": 12.475951044,
+   "registered_at": "2026-11-18T23:49:13Z",
+   "registrar": "Cloudflare, Inc.",
+   "verdict": "new"
   }
  ]
 }
