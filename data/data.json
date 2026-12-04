@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T09:30:19Z",
+ "generated_at": "2026-12-04T09:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 158763,
-  "last_log_update": "2026-12-04T09:30:09.633310996Z",
+  "total_lag": 86099,
+  "last_log_update": "2026-12-04T09:45:09.656528125Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -6178,6 +6178,42 @@
    "detection_delay_sec": 3.321784579,
    "registered_at": "2026-12-02T22:21:59Z",
    "registrar": "NameCheap, Inc.",
+   "verdict": "new"
+  },
+  {
+   "domain": "rmm2shell.com",
+   "label": "rmm2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-04T09:31:56.353541621Z",
+   "names": [
+    "*.rmm2shell.com",
+    "rmm2shell.com"
+   ],
+   "log": "Google ParcelYard2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 2.646541621,
+   "registered_at": "2026-12-04T09:29:46Z",
+   "registrar": "Cloudflare, Inc.",
+   "verdict": "new"
+  },
+  {
+   "domain": "defaultcreds2shell.com",
+   "label": "defaultcreds2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-04T09:31:56.353741581Z",
+   "names": [
+    "*.defaultcreds2shell.com",
+    "defaultcreds2shell.com"
+   ],
+   "log": "Google ParcelYard2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 2.460741581,
+   "registered_at": "2026-12-04T09:29:45Z",
+   "registrar": "Cloudflare, Inc.",
    "verdict": "new"
   }
  ]
