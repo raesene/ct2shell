@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T16:45:19Z",
+ "generated_at": "2026-12-04T17:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 99799,
-  "last_log_update": "2026-12-04T16:45:09.59049785Z",
+  "total_lag": 661943,
+  "last_log_update": "2026-12-04T17:00:09.651017747Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -6215,6 +6215,23 @@
    "registered_at": "2026-12-04T09:29:45Z",
    "registrar": "Cloudflare, Inc.",
    "verdict": "new"
+  },
+  {
+   "domain": "block-wp2shell.ph",
+   "label": "block-wp2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "ph",
+   "hosted": false,
+   "first_seen": "2026-12-04T16:46:07.719451294Z",
+   "names": [
+    "www.block-wp2shell.ph"
+   ],
+   "log": "Google ParcelYard2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 1.715451294,
+   "crtsh_cert_count": 1,
+   "crtsh_earliest_not_before": "2026-08-31T09:56:11Z",
+   "verdict": "existing"
   }
  ]
 }
