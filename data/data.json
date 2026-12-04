@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T03:45:19Z",
+ "generated_at": "2026-12-04T04:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 191837,
-  "last_log_update": "2026-12-04T03:45:09.634653138Z",
+  "total_lag": 887466,
+  "last_log_update": "2026-12-04T04:00:09.650801524Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -6144,6 +6144,24 @@
    "registered_at": "2026-11-18T23:49:13Z",
    "registrar": "Cloudflare, Inc.",
    "verdict": "new"
+  },
+  {
+   "domain": "mh4root.workers.dev",
+   "label": "mh4root",
+   "matched_suffix": "4root",
+   "public_suffix": "workers.dev",
+   "hosted": true,
+   "first_seen": "2026-12-04T03:52:37.283102438Z",
+   "names": [
+    "*.mh4root.workers.dev",
+    "mh4root.workers.dev"
+   ],
+   "log": "DigiCert Wyvern2027h1",
+   "issuer": "Google Trust Services WE1",
+   "detection_delay_sec": 2.166102438,
+   "crtsh_cert_count": 26,
+   "crtsh_earliest_not_before": "2025-02-20T18:36:11Z",
+   "verdict": "existing"
   }
  ]
 }
