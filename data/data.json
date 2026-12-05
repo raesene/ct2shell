@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T10:31:19Z",
+ "generated_at": "2026-12-05T10:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 202828,
-  "last_log_update": "2026-12-05T10:31:09.643765788Z",
+  "total_lag": 80461,
+  "last_log_update": "2026-12-05T10:45:09.655816099Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -6302,6 +6302,24 @@
    "detection_delay_sec": 2.027588682,
    "registered_at": "2026-12-05T01:16:16Z",
    "registrar": "Cloudflare, Inc.",
+   "verdict": "new"
+  },
+  {
+   "domain": "jll2shell.com",
+   "label": "jll2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-05T10:33:20.164745913Z",
+   "names": [
+    "*.jll2shell.com",
+    "jll2shell.com"
+   ],
+   "log": "Google PlumbersArms2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 3.679745913,
+   "registered_at": "2026-12-05T10:28:21Z",
+   "registrar": "Porkbun LLC",
    "verdict": "new"
   }
  ]
