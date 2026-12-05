@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T10:45:19Z",
+ "generated_at": "2026-12-05T11:01:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 80461,
-  "last_log_update": "2026-12-05T10:45:09.655816099Z",
+  "total_lag": 531623,
+  "last_log_update": "2026-12-05T11:01:09.553822855Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -6320,6 +6320,24 @@
    "detection_delay_sec": 3.679745913,
    "registered_at": "2026-12-05T10:28:21Z",
    "registrar": "Porkbun LLC",
+   "verdict": "new"
+  },
+  {
+   "domain": "aliyun2shell.com",
+   "label": "aliyun2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-05T10:43:22.358145162Z",
+   "names": [
+    "*.aliyun2shell.com",
+    "aliyun2shell.com"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Let's Encrypt YR1",
+   "detection_delay_sec": 1.7321451620000001,
+   "registered_at": "2026-12-05T10:41:41Z",
+   "registrar": "Spaceship, Inc.",
    "verdict": "new"
   }
  ]
