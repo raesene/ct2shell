@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T17:00:19Z",
+ "generated_at": "2026-12-05T17:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 737952,
-  "last_log_update": "2026-12-05T17:00:09.653148985Z",
+  "total_lag": 288613,
+  "last_log_update": "2026-12-05T17:15:09.652188423Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -6393,6 +6393,25 @@
    "registrar": "NameCheap, Inc.",
    "crtsh_cert_count": 27,
    "crtsh_earliest_not_before": "2021-03-29T00:00:00Z",
+   "verdict": "existing"
+  },
+  {
+   "domain": "14root.com",
+   "label": "14root",
+   "matched_suffix": "4root",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-05T17:03:54.243721794Z",
+   "names": [
+    "www.14root.com"
+   ],
+   "log": "Google PlumbersArms2027h1",
+   "issuer": "Google Trust Services WR3",
+   "detection_delay_sec": 4.173721794,
+   "registered_at": "2023-01-04T02:39:50Z",
+   "registrar": "Squarespace Domains II LLC",
+   "crtsh_cert_count": 59,
+   "crtsh_earliest_not_before": "2020-02-07T13:15:21Z",
    "verdict": "existing"
   }
  ]
