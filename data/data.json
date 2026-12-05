@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T01:15:19Z",
+ "generated_at": "2026-12-05T01:30:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 256469,
-  "last_log_update": "2026-12-05T01:15:19.664112681Z",
+  "total_lag": 206821,
+  "last_log_update": "2026-12-05T01:30:09.616505898Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -6284,6 +6284,24 @@
    "detection_delay_sec": 1.4737882039999999,
    "registered_at": "2026-12-05T00:53:34Z",
    "registrar": "Squarespace Domains LLC",
+   "verdict": "new"
+  },
+  {
+   "domain": "btc2shell.com",
+   "label": "btc2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-05T01:18:27.473588682Z",
+   "names": [
+    "*.btc2shell.com",
+    "btc2shell.com"
+   ],
+   "log": "Google PlumbersArms2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 2.027588682,
+   "registered_at": "2026-12-05T01:16:16Z",
+   "registrar": "Cloudflare, Inc.",
    "verdict": "new"
   }
  ]
