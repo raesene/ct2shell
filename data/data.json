@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T18:30:19Z",
+ "generated_at": "2026-12-05T18:46:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 203156,
-  "last_log_update": "2026-12-05T18:30:09.577913967Z",
+  "total_lag": 57985,
+  "last_log_update": "2026-12-05T18:46:09.66506833Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -6413,6 +6413,23 @@
    "crtsh_cert_count": 59,
    "crtsh_earliest_not_before": "2020-02-07T13:15:21Z",
    "verdict": "existing"
+  },
+  {
+   "domain": "markdown2shell.com",
+   "label": "markdown2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-05T18:37:58.652753059Z",
+   "names": [
+    "www.markdown2shell.com"
+   ],
+   "log": "IPng Networks Gouda2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 5.858753059,
+   "registered_at": "2026-12-02T12:46:13Z",
+   "registrar": "NameCheap, Inc.",
+   "verdict": "new"
   }
  ]
 }
