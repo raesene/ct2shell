@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T22:30:18Z",
+ "generated_at": "2026-12-05T22:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 203759,
-  "last_log_update": "2026-12-05T22:30:09.592585201Z",
+  "total_lag": 51237,
+  "last_log_update": "2026-12-05T22:45:09.662140149Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -6429,6 +6429,23 @@
    "detection_delay_sec": 5.858753059,
    "registered_at": "2026-12-02T12:46:13Z",
    "registrar": "NameCheap, Inc.",
+   "verdict": "new"
+  },
+  {
+   "domain": "ray2shell.com",
+   "label": "ray2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-05T22:29:40.438761504Z",
+   "names": [
+    "ray2shell.com"
+   ],
+   "log": "Geomys Trastevere2027h1",
+   "issuer": "Let's Encrypt YR1",
+   "detection_delay_sec": 4.652761504,
+   "registered_at": "2026-11-19T01:51:34Z",
+   "registrar": "Name.com, Inc.",
    "verdict": "new"
   }
  ]
