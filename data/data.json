@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T14:30:18Z",
+ "generated_at": "2026-12-06T14:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 1658044,
-  "last_log_update": "2026-12-06T14:30:09.643103313Z",
+  "total_lag": 1616093,
+  "last_log_update": "2026-12-06T14:45:09.651088162Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -6517,6 +6517,23 @@
    "crtsh_cert_count": 6,
    "crtsh_earliest_not_before": "2026-08-16T07:04:54Z",
    "verdict": "existing"
+  },
+  {
+   "domain": "mysql2shell.com",
+   "label": "mysql2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-06T14:34:05.95892398Z",
+   "names": [
+    "www.mysql2shell.com"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Google Trust Services WR1",
+   "detection_delay_sec": 1.88092398,
+   "registered_at": "2026-11-18T18:52:25Z",
+   "registrar": "Cloudflare, Inc.",
+   "verdict": "new"
   }
  ]
 }
