@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T00:30:18Z",
+ "generated_at": "2026-12-06T00:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 208736,
-  "last_log_update": "2026-12-06T00:30:09.658770594Z",
+  "total_lag": 96764,
+  "last_log_update": "2026-12-06T00:45:09.613535358Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -6480,6 +6480,23 @@
    "detection_delay_sec": 2.380578839,
    "registered_at": "2026-12-06T00:00:39Z",
    "registrar": "Squarespace Domains LLC",
+   "verdict": "new"
+  },
+  {
+   "domain": "noob2shell.com",
+   "label": "noob2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-06T00:27:52.140196327Z",
+   "names": [
+    "www.noob2shell.com"
+   ],
+   "log": "Google PlumbersArms2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 2.149196327,
+   "registered_at": "2026-12-03T01:30:26Z",
+   "registrar": "NameCheap, Inc.",
    "verdict": "new"
   }
  ]
