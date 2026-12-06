@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T16:45:19Z",
+ "generated_at": "2026-12-06T17:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 2647658,
-  "last_log_update": "2026-12-06T16:45:09.650637929Z",
+  "total_lag": 3427077,
+  "last_log_update": "2026-12-06T17:00:09.606305521Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -6552,6 +6552,43 @@
    "registered_at": "2026-12-06T09:27:24Z",
    "registrar": "Amazon Registrar, Inc.",
    "verdict": "new"
+  },
+  {
+   "domain": "z4root.ph",
+   "label": "z4root",
+   "matched_suffix": "4root",
+   "public_suffix": "ph",
+   "hosted": false,
+   "first_seen": "2026-12-06T16:44:20.716218115Z",
+   "names": [
+    "z4root.ph"
+   ],
+   "log": "DigiCert Wyvern2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 4.456218115,
+   "crtsh_cert_count": 3,
+   "crtsh_earliest_not_before": "2026-07-15T08:20:16Z",
+   "verdict": "existing"
+  },
+  {
+   "domain": "h2root.com",
+   "label": "h2root",
+   "matched_suffix": "2root",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-06T16:46:12.307090431Z",
+   "names": [
+    "*.h2root.com",
+    "h2root.com"
+   ],
+   "log": "DigiCert Wyvern2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 2.117090431,
+   "registered_at": "2020-07-21T08:34:33Z",
+   "registrar": "Cloudflare, Inc.",
+   "crtsh_cert_count": 105,
+   "crtsh_earliest_not_before": "2020-07-21T00:00:00Z",
+   "verdict": "existing"
   }
  ]
 }
