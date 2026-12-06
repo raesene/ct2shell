@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T00:00:18Z",
+ "generated_at": "2026-12-06T00:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 646564,
-  "last_log_update": "2026-12-06T00:00:09.653115238Z",
+  "total_lag": 203498,
+  "last_log_update": "2026-12-06T00:15:09.632932648Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -6446,6 +6446,40 @@
    "detection_delay_sec": 4.652761504,
    "registered_at": "2026-11-19T01:51:34Z",
    "registrar": "Name.com, Inc.",
+   "verdict": "new"
+  },
+  {
+   "domain": "sdr2shell.com",
+   "label": "sdr2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-06T00:01:21.057544885Z",
+   "names": [
+    "sdr2shell.com"
+   ],
+   "log": "Google ParcelYard2027h1",
+   "issuer": "Let's Encrypt YR2",
+   "detection_delay_sec": 6.166544885,
+   "registered_at": "2026-12-06T00:00:45Z",
+   "registrar": "Squarespace Domains LLC",
+   "verdict": "new"
+  },
+  {
+   "domain": "usrp2shell.com",
+   "label": "usrp2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-06T00:01:58.573578839Z",
+   "names": [
+    "usrp2shell.com"
+   ],
+   "log": "Geomys Tuscolo2027h1",
+   "issuer": "Let's Encrypt YR2",
+   "detection_delay_sec": 2.380578839,
+   "registered_at": "2026-12-06T00:00:39Z",
+   "registrar": "Squarespace Domains LLC",
    "verdict": "new"
   }
  ]
