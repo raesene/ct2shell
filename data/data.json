@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T17:00:19Z",
+ "generated_at": "2026-12-06T17:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 3427077,
-  "last_log_update": "2026-12-06T17:00:09.606305521Z",
+  "total_lag": 2935837,
+  "last_log_update": "2026-12-06T17:15:09.660297115Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -6588,6 +6588,24 @@
    "registrar": "Cloudflare, Inc.",
    "crtsh_cert_count": 105,
    "crtsh_earliest_not_before": "2020-07-21T00:00:00Z",
+   "verdict": "existing"
+  },
+  {
+   "domain": "dgi512root.direct.quickconnect.to",
+   "label": "dgi512root",
+   "matched_suffix": "2root",
+   "public_suffix": "direct.quickconnect.to",
+   "hosted": true,
+   "first_seen": "2026-12-06T17:04:38.160164689Z",
+   "names": [
+    "*.dgi512root.direct.quickconnect.to",
+    "dgi512root.direct.quickconnect.to"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Let's Encrypt YR1",
+   "detection_delay_sec": 4.002164689,
+   "crtsh_cert_count": 40,
+   "crtsh_earliest_not_before": "2023-06-27T13:01:20Z",
    "verdict": "existing"
   }
  ]
