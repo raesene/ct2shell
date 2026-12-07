@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T23:01:19Z",
+ "generated_at": "2026-12-07T23:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 7634439,
-  "last_log_update": "2026-12-07T23:01:09.662818008Z",
+  "total_lag": 7226454,
+  "last_log_update": "2026-12-07T23:15:09.659318188Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -6847,6 +6847,23 @@
    "issuer": "Let's Encrypt YE2",
    "detection_delay_sec": 1.770316589,
    "registered_at": "2026-12-07T22:28:38Z",
+   "registrar": "Porkbun LLC",
+   "verdict": "new"
+  },
+  {
+   "domain": "hid2shell.com",
+   "label": "hid2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-07T23:10:35.610658516Z",
+   "names": [
+    "hid2shell.com"
+   ],
+   "log": "Google ParcelYard2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 2.146658516,
+   "registered_at": "2026-12-07T23:06:21Z",
    "registrar": "Porkbun LLC",
    "verdict": "new"
   }
