@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T23:45:19Z",
+ "generated_at": "2026-12-07T00:01:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 4764864,
-  "last_log_update": "2026-12-06T23:45:09.639957118Z",
+  "total_lag": 5466317,
+  "last_log_update": "2026-12-07T00:01:09.657498843Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -6606,6 +6606,42 @@
    "detection_delay_sec": 4.002164689,
    "crtsh_cert_count": 40,
    "crtsh_earliest_not_before": "2023-06-27T13:01:20Z",
+   "verdict": "existing"
+  },
+  {
+   "domain": "defender2shell.com",
+   "label": "defender2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-06T23:44:41.117273571Z",
+   "names": [
+    "www.defender2shell.com"
+   ],
+   "log": "Google ParcelYard2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 1.280273571,
+   "registered_at": "2026-12-04T08:24:05Z",
+   "registrar": "NameCheap, Inc.",
+   "verdict": "new"
+  },
+  {
+   "domain": "null2root.com",
+   "label": "null2root",
+   "matched_suffix": "2root",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-06T23:45:59.430817538Z",
+   "names": [
+    "www.null2root.com"
+   ],
+   "log": "IPng Networks Halloumi2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 2.483817538,
+   "registered_at": "2025-06-05T15:59:18Z",
+   "registrar": "NameCheap, Inc.",
+   "crtsh_cert_count": 21,
+   "crtsh_earliest_not_before": "2020-08-24T00:00:00Z",
    "verdict": "existing"
   }
  ]
