@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T18:45:19Z",
+ "generated_at": "2026-12-07T19:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 5876926,
-  "last_log_update": "2026-12-07T18:45:09.536636036Z",
+  "total_lag": 6455351,
+  "last_log_update": "2026-12-07T19:00:09.65624717Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -6795,6 +6795,23 @@
    "registered_at": "2026-12-07T16:11:17Z",
    "registrar": "Blacknight Internet Solutions Ltd.",
    "verdict": "new"
+  },
+  {
+   "domain": "tls2shell.cn",
+   "label": "tls2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "cn",
+   "hosted": false,
+   "first_seen": "2026-12-07T18:55:22.749437025Z",
+   "names": [
+    "tls2shell.cn",
+    "www.tls2shell.cn"
+   ],
+   "log": "IPng Networks Halloumi2027h1",
+   "issuer": "Let's Encrypt YR1",
+   "detection_delay_sec": 4.032437025,
+   "crtsh_cert_count": 0,
+   "verdict": "likely_new"
   }
  ]
 }
