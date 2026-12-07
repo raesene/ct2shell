@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T19:00:19Z",
+ "generated_at": "2026-12-07T19:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 6455351,
-  "last_log_update": "2026-12-07T19:00:09.65624717Z",
+  "total_lag": 5850728,
+  "last_log_update": "2026-12-07T19:15:09.631711204Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -6812,6 +6812,25 @@
    "detection_delay_sec": 4.032437025,
    "crtsh_cert_count": 0,
    "verdict": "likely_new"
+  },
+  {
+   "domain": "mediawiki2shell.com",
+   "label": "mediawiki2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-07T19:00:17.518349656Z",
+   "names": [
+    "mediawiki2shell.com",
+    "www.mediawiki2shell.com"
+   ],
+   "log": "Google PlumbersArms2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 3.549349656,
+   "registered_at": "2026-11-05T23:05:00Z",
+   "registrar": "Porkbun LLC",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
   }
  ]
 }
