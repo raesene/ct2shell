@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T07:00:19Z",
+ "generated_at": "2026-12-07T07:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 7859414,
-  "last_log_update": "2026-12-07T07:00:09.648130935Z",
+  "total_lag": 7397053,
+  "last_log_update": "2026-12-07T07:15:09.603755551Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -6687,6 +6687,26 @@
    "registrar": "IONOS SE",
    "crtsh_cert_count": 18,
    "crtsh_earliest_not_before": "2025-11-20T12:11:08Z",
+   "verdict": "existing"
+  },
+  {
+   "domain": "rook2root.pl",
+   "label": "rook2root",
+   "matched_suffix": "2root",
+   "public_suffix": "pl",
+   "hosted": false,
+   "first_seen": "2026-12-07T06:57:40.113870871Z",
+   "names": [
+    "*.rook2root.pl",
+    "rook2root.pl"
+   ],
+   "log": "Geomys Tuscolo2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 1.9218708709999999,
+   "registered_at": "2025-05-08T09:46:19Z",
+   "registrar": "Key-Systems GmbH",
+   "crtsh_cert_count": 61,
+   "crtsh_earliest_not_before": "2025-05-08T20:36:15Z",
    "verdict": "existing"
   }
  ]
