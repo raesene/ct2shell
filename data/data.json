@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T05:45:19Z",
+ "generated_at": "2026-12-07T06:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 6955729,
-  "last_log_update": "2026-12-07T05:45:09.637507635Z",
+  "total_lag": 7493061,
+  "last_log_update": "2026-12-07T06:00:09.658416557Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -6660,6 +6660,34 @@
    "registered_at": "2026-12-07T00:55:06Z",
    "registrar": "Spaceship, Inc.",
    "verdict": "new"
+  },
+  {
+   "domain": "qi2root.com",
+   "label": "qi2root",
+   "matched_suffix": "2root",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-07T05:42:37.06421727Z",
+   "names": [
+    "autoconfig.qi2root.com",
+    "autodiscover.qi2root.com",
+    "cpanel.qi2root.com",
+    "cpcalendars.qi2root.com",
+    "cpcontacts.qi2root.com",
+    "mail.qi2root.com",
+    "qi2root.com",
+    "webdisk.qi2root.com",
+    "webmail.qi2root.com",
+    "www.qi2root.com"
+   ],
+   "log": "IPng Networks Gouda2027h1",
+   "issuer": "Let's Encrypt YR2",
+   "detection_delay_sec": 4.27121727,
+   "registered_at": "2025-07-27T10:04:04Z",
+   "registrar": "IONOS SE",
+   "crtsh_cert_count": 18,
+   "crtsh_earliest_not_before": "2025-11-20T12:11:08Z",
+   "verdict": "existing"
   }
  ]
 }
