@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T16:30:19Z",
+ "generated_at": "2026-12-07T16:46:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 5613364,
-  "last_log_update": "2026-12-07T16:30:09.648968468Z",
+  "total_lag": 5657489,
+  "last_log_update": "2026-12-07T16:46:09.604012992Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -6777,6 +6777,23 @@
    "detection_delay_sec": 4.797452824,
    "registered_at": "2026-12-04T18:08:02Z",
    "registrar": "NameCheap, Inc.",
+   "verdict": "new"
+  },
+  {
+   "domain": "acronis2root.com",
+   "label": "acronis2root",
+   "matched_suffix": "2root",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-07T16:31:43.148671625Z",
+   "names": [
+    "acronis2root.com"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Google Trust Services WR1",
+   "detection_delay_sec": 1.542671625,
+   "registered_at": "2026-12-07T16:11:17Z",
+   "registrar": "Blacknight Internet Solutions Ltd.",
    "verdict": "new"
   }
  ]
