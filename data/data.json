@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T11:01:19Z",
+ "generated_at": "2026-12-07T11:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 7892097,
-  "last_log_update": "2026-12-07T11:01:09.652969148Z",
+  "total_lag": 7359664,
+  "last_log_update": "2026-12-07T11:15:09.640216109Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -6725,6 +6725,23 @@
    "detection_delay_sec": 5.610945849,
    "registered_at": "2026-12-07T09:13:06Z",
    "registrar": "HOSTINGER operations, UAB",
+   "verdict": "new"
+  },
+  {
+   "domain": "si2shell.com",
+   "label": "si2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-07T11:02:50.525811731Z",
+   "names": [
+    "www.si2shell.com"
+   ],
+   "log": "Geomys Tuscolo2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 0.733811731,
+   "registered_at": "2026-12-04T18:06:02Z",
+   "registrar": "NameCheap, Inc.",
    "verdict": "new"
   }
  ]
