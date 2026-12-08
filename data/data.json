@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T21:16:19Z",
+ "generated_at": "2026-12-08T21:30:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 3539163,
-  "last_log_update": "2026-12-08T21:16:09.614919978Z",
+  "total_lag": 3119334,
+  "last_log_update": "2026-12-08T21:30:09.642394229Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -6955,6 +6955,42 @@
    "crtsh_cert_count": 13,
    "crtsh_earliest_not_before": "2021-10-27T02:25:17Z",
    "verdict": "existing"
+  },
+  {
+   "domain": "2shell.watch",
+   "label": "2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "watch",
+   "hosted": false,
+   "first_seen": "2026-12-08T21:13:19.95293692Z",
+   "names": [
+    "*.2shell.watch",
+    "2shell.watch"
+   ],
+   "log": "Google PlumbersArms2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 5.07893692,
+   "registered_at": "2026-12-08T20:42:49.562Z",
+   "registrar": "NameCheap, Inc.",
+   "verdict": "new"
+  },
+  {
+   "domain": "ai2root.com",
+   "label": "ai2root",
+   "matched_suffix": "2root",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-08T21:23:35.528437755Z",
+   "names": [
+    "ai2root.com",
+    "www.ai2root.com"
+   ],
+   "log": "IPng Networks Gouda2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 4.734437755,
+   "registered_at": "2026-12-08T21:22:10Z",
+   "registrar": "HOSTINGER operations, UAB",
+   "verdict": "new"
   }
  ]
 }
