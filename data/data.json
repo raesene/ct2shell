@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T01:16:19Z",
+ "generated_at": "2026-12-08T01:30:18Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 7191345,
-  "last_log_update": "2026-12-08T01:16:09.652384857Z",
+  "total_lag": 7223076,
+  "last_log_update": "2026-12-08T01:30:09.610698865Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -6866,6 +6866,23 @@
    "registered_at": "2026-12-07T23:06:21Z",
    "registrar": "Porkbun LLC",
    "verdict": "new"
+  },
+  {
+   "domain": "a2root.com.ph",
+   "label": "a2root",
+   "matched_suffix": "2root",
+   "public_suffix": "com.ph",
+   "hosted": false,
+   "first_seen": "2026-12-08T01:14:43.04937849Z",
+   "names": [
+    "a2root.com.ph"
+   ],
+   "log": "DigiCert Wyvern2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 1.76437849,
+   "crtsh_cert_count": 2,
+   "crtsh_earliest_not_before": "2026-07-16T00:11:54Z",
+   "verdict": "existing"
   }
  ]
 }
