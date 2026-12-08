@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T15:00:19Z",
+ "generated_at": "2026-12-08T15:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 5772226,
-  "last_log_update": "2026-12-08T15:00:09.593270234Z",
+  "total_lag": 5298870,
+  "last_log_update": "2026-12-08T15:15:09.598630834Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -6918,6 +6918,23 @@
    "registered_at": "2026-12-06T02:52:18Z",
    "registrar": "NameCheap, Inc.",
    "verdict": "new"
+  },
+  {
+   "domain": "react2shell.de",
+   "label": "react2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "de",
+   "hosted": false,
+   "first_seen": "2026-12-08T15:00:22.599256796Z",
+   "names": [
+    "react2shell.de"
+   ],
+   "log": "DigiCert Wyvern2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 1.898256796,
+   "crtsh_cert_count": 14,
+   "crtsh_earliest_not_before": "2025-12-14T15:43:11Z",
+   "verdict": "existing"
   }
  ]
 }
