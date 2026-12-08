@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T16:30:19Z",
+ "generated_at": "2026-12-08T16:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 4850188,
-  "last_log_update": "2026-12-08T16:30:09.643704599Z",
+  "total_lag": 4831300,
+  "last_log_update": "2026-12-08T16:45:09.643789728Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -6934,6 +6934,26 @@
    "detection_delay_sec": 1.898256796,
    "crtsh_cert_count": 14,
    "crtsh_earliest_not_before": "2025-12-14T15:43:11Z",
+   "verdict": "existing"
+  },
+  {
+   "domain": "noob2root.com",
+   "label": "noob2root",
+   "matched_suffix": "2root",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-08T16:31:42.360271776Z",
+   "names": [
+    "*.noob2root.com",
+    "noob2root.com"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Google Trust Services WE1",
+   "detection_delay_sec": 1.354271776,
+   "registered_at": "2026-08-12T11:36:00Z",
+   "registrar": "Cloudflare, Inc.",
+   "crtsh_cert_count": 13,
+   "crtsh_earliest_not_before": "2021-10-27T02:25:17Z",
    "verdict": "existing"
   }
  ]
