@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T13:00:19Z",
+ "generated_at": "2026-12-08T13:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 6017461,
-  "last_log_update": "2026-12-08T13:00:09.648945545Z",
+  "total_lag": 5332239,
+  "last_log_update": "2026-12-08T13:15:09.628015829Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -6900,6 +6900,23 @@
    "detection_delay_sec": 1.264791908,
    "registered_at": "2026-12-08T07:38:31Z",
    "registrar": "Cloudflare, Inc.",
+   "verdict": "new"
+  },
+  {
+   "domain": "phish2shell.com",
+   "label": "phish2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-08T13:03:06.884190667Z",
+   "names": [
+    "www.phish2shell.com"
+   ],
+   "log": "DigiCert Wyvern2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 2.100190667,
+   "registered_at": "2026-12-06T02:52:18Z",
+   "registrar": "NameCheap, Inc.",
    "verdict": "new"
   }
  ]
