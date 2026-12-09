@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T20:45:19Z",
+ "generated_at": "2026-12-09T21:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 1079619,
-  "last_log_update": "2026-12-09T20:45:09.652314606Z",
+  "total_lag": 1748244,
+  "last_log_update": "2026-12-09T21:00:09.652572493Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -7064,6 +7064,60 @@
    "crtsh_cert_count": 21,
    "crtsh_earliest_not_before": "2024-03-01T10:30:06Z",
    "verdict": "existing"
+  },
+  {
+   "domain": "astro4root.com",
+   "label": "astro4root",
+   "matched_suffix": "4root",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-09T20:42:27.682623721Z",
+   "names": [
+    "astro4root.com",
+    "www.astro4root.com"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 1.911623721,
+   "registered_at": "2026-12-09T18:25:18Z",
+   "registrar": "Tucows Domains Inc.",
+   "verdict": "new"
+  },
+  {
+   "domain": "matthewgreen2shell.com",
+   "label": "matthewgreen2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-09T20:44:42.179711385Z",
+   "names": [
+    "*.matthewgreen2shell.com",
+    "matthewgreen2shell.com"
+   ],
+   "log": "DigiCert Wyvern2027h1",
+   "issuer": "Let's Encrypt YR1",
+   "detection_delay_sec": 1.528711385,
+   "registered_at": "2026-12-09T20:31:56Z",
+   "registrar": "Spaceship, Inc.",
+   "verdict": "new"
+  },
+  {
+   "domain": "tfstate2shell.com",
+   "label": "tfstate2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-09T20:48:10.757756901Z",
+   "names": [
+    "*.tfstate2shell.com",
+    "tfstate2shell.com"
+   ],
+   "log": "Geomys Tuscolo2027h1",
+   "issuer": "Google Trust Services WE1",
+   "detection_delay_sec": 0.765756901,
+   "registered_at": "2026-12-09T20:45:04Z",
+   "registrar": "Key-Systems GmbH",
+   "verdict": "new"
   }
  ]
 }
