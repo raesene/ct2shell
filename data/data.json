@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T17:16:19Z",
+ "generated_at": "2026-12-09T17:30:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 781445,
-  "last_log_update": "2026-12-09T17:16:09.651306348Z",
+  "total_lag": 459538,
+  "last_log_update": "2026-12-09T17:30:09.643876161Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -7043,6 +7043,26 @@
    "detection_delay_sec": 2.703218311,
    "crtsh_cert_count": 2,
    "crtsh_earliest_not_before": "2026-08-13T03:23:07Z",
+   "verdict": "existing"
+  },
+  {
+   "domain": "routes2root.com",
+   "label": "routes2root",
+   "matched_suffix": "2root",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-09T17:20:17.419917772Z",
+   "names": [
+    "*.routes2root.com",
+    "routes2root.com"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Let's Encrypt YR1",
+   "detection_delay_sec": 1.319917772,
+   "registered_at": "2024-02-28T17:24:26Z",
+   "registrar": "GoDaddy.com, LLC",
+   "crtsh_cert_count": 21,
+   "crtsh_earliest_not_before": "2024-03-01T10:30:06Z",
    "verdict": "existing"
   }
  ]
