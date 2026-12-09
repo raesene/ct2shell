@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T00:30:19Z",
+ "generated_at": "2026-12-09T00:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 475395,
-  "last_log_update": "2026-12-09T00:30:09.599376217Z",
+  "total_lag": 513910,
+  "last_log_update": "2026-12-09T00:45:09.664823171Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -6990,6 +6990,24 @@
    "detection_delay_sec": 4.734437755,
    "registered_at": "2026-12-08T21:22:10Z",
    "registrar": "HOSTINGER operations, UAB",
+   "verdict": "new"
+  },
+  {
+   "domain": "cloudleak2shell.com",
+   "label": "cloudleak2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-09T00:36:55.201435894Z",
+   "names": [
+    "*.cloudleak2shell.com",
+    "cloudleak2shell.com"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Sectigo Limited Sectigo Public Server Authentication CA DV R36",
+   "detection_delay_sec": 1.492435894,
+   "registered_at": "2026-12-08T23:11:58Z",
+   "registrar": "NameCheap, Inc.",
    "verdict": "new"
   }
  ]
