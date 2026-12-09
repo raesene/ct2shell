@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T10:16:19Z",
+ "generated_at": "2026-12-09T10:30:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 717017,
-  "last_log_update": "2026-12-09T10:16:09.650690948Z",
+  "total_lag": 626020,
+  "last_log_update": "2026-12-09T10:30:09.651100515Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -7025,6 +7025,24 @@
    "detection_delay_sec": 5.8198203710000005,
    "crtsh_cert_count": 2,
    "crtsh_earliest_not_before": "2026-07-25T19:32:21Z",
+   "verdict": "existing"
+  },
+  {
+   "domain": "noob2root.workers.dev",
+   "label": "noob2root",
+   "matched_suffix": "2root",
+   "public_suffix": "workers.dev",
+   "hosted": true,
+   "first_seen": "2026-12-09T10:17:11.981218311Z",
+   "names": [
+    "*.noob2root.workers.dev",
+    "noob2root.workers.dev"
+   ],
+   "log": "DigiCert Wyvern2027h1",
+   "issuer": "Google Trust Services WE1",
+   "detection_delay_sec": 2.703218311,
+   "crtsh_cert_count": 2,
+   "crtsh_earliest_not_before": "2026-08-13T03:23:07Z",
    "verdict": "existing"
   }
  ]
