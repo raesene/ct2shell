@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T18:46:19Z",
+ "generated_at": "2026-12-10T19:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 514559,
-  "last_log_update": "2026-12-10T18:46:09.64627283Z",
+  "total_lag": 1403081,
+  "last_log_update": "2026-12-10T19:00:09.655770182Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -7242,6 +7242,26 @@
    "registered_at": "2026-12-10T17:47:31Z",
    "registrar": "RegistryGate GmbH",
    "verdict": "new"
+  },
+  {
+   "domain": "root2root.com",
+   "label": "root2root",
+   "matched_suffix": "2root",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-10T18:49:11.40907847Z",
+   "names": [
+    "*.root2root.com",
+    "root2root.com"
+   ],
+   "log": "IPng Networks Halloumi2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 3.09007847,
+   "registered_at": "2025-08-18T01:23:32Z",
+   "registrar": "Tucows Domains Inc.",
+   "crtsh_cert_count": 19,
+   "crtsh_earliest_not_before": "2019-01-11T04:02:29Z",
+   "verdict": "existing"
   }
  ]
 }
