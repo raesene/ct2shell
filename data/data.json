@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T16:00:19Z",
+ "generated_at": "2026-12-10T16:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 1749934,
-  "last_log_update": "2026-12-10T16:00:09.66322136Z",
+  "total_lag": 1146991,
+  "last_log_update": "2026-12-10T16:15:09.657070168Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -7188,6 +7188,24 @@
    "detection_delay_sec": 5.028770478,
    "crtsh_cert_count": 0,
    "verdict": "likely_new"
+  },
+  {
+   "domain": "poc2shell.com",
+   "label": "poc2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-10T16:10:01.290032806Z",
+   "names": [
+    "*.poc2shell.com",
+    "poc2shell.com"
+   ],
+   "log": "Geomys Tuscolo2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 2.498032806,
+   "registered_at": "2026-12-10T15:44:51Z",
+   "registrar": "NameCheap, Inc.",
+   "verdict": "new"
   }
  ]
 }
