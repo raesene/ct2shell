@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T17:30:19Z",
+ "generated_at": "2026-12-10T17:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 651994,
-  "last_log_update": "2026-12-10T17:30:09.662740334Z",
+  "total_lag": 443281,
+  "last_log_update": "2026-12-10T17:45:09.658143294Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -7205,6 +7205,24 @@
    "detection_delay_sec": 2.498032806,
    "registered_at": "2026-12-10T15:44:51Z",
    "registrar": "NameCheap, Inc.",
+   "verdict": "new"
+  },
+  {
+   "domain": "afk2shell.com",
+   "label": "afk2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-10T17:36:34.445338662Z",
+   "names": [
+    "*.afk2shell.com",
+    "afk2shell.com"
+   ],
+   "log": "Google ParcelYard2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 2.413338662,
+   "registered_at": "2026-12-10T17:34:20Z",
+   "registrar": "Cloudflare, Inc.",
    "verdict": "new"
   }
  ]
