@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T06:46:19Z",
+ "generated_at": "2026-12-10T07:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 135274,
-  "last_log_update": "2026-12-10T06:46:09.662542081Z",
+  "total_lag": 1070218,
+  "last_log_update": "2026-12-10T07:00:09.640726165Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -7154,6 +7154,23 @@
    "registered_at": "2026-12-10T02:09:22Z",
    "registrar": "HOSTINGER operations, UAB",
    "verdict": "new"
+  },
+  {
+   "domain": "rook2root.es",
+   "label": "rook2root",
+   "matched_suffix": "2root",
+   "public_suffix": "es",
+   "hosted": false,
+   "first_seen": "2026-12-10T06:48:22.27074358Z",
+   "names": [
+    "www.rook2root.es"
+   ],
+   "log": "GoDaddy Aquamarine2027h1",
+   "issuer": "GoDaddy.com GoDaddy TLS Intermediate CA DV - R1v1",
+   "detection_delay_sec": 4.36874358,
+   "crtsh_cert_count": 3,
+   "crtsh_earliest_not_before": "2025-07-06T10:45:49Z",
+   "verdict": "existing"
   }
  ]
 }
