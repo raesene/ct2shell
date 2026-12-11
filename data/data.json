@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T13:15:19Z",
+ "generated_at": "2026-12-11T13:30:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 199726,
-  "last_log_update": "2026-12-11T13:15:19.273773213Z",
+  "total_lag": 44417,
+  "last_log_update": "2026-12-11T13:30:09.531959006Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -7350,6 +7350,24 @@
    "registered_at": "2026-12-09T11:06:47Z",
    "registrar": "RegistryGate GmbH",
    "verdict": "new"
+  },
+  {
+   "domain": "pwn4shell.workers.dev",
+   "label": "pwn4shell",
+   "matched_suffix": "4shell",
+   "public_suffix": "workers.dev",
+   "hosted": true,
+   "first_seen": "2026-12-11T13:16:38.243113809Z",
+   "names": [
+    "*.pwn4shell.workers.dev",
+    "pwn4shell.workers.dev"
+   ],
+   "log": "Google ParcelYard2027h1",
+   "issuer": "Google Trust Services WE1",
+   "detection_delay_sec": 6.215113809,
+   "crtsh_cert_count": 27,
+   "crtsh_earliest_not_before": "2024-09-06T00:08:51Z",
+   "verdict": "existing"
   }
  ]
 }
