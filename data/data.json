@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T00:00:19Z",
+ "generated_at": "2026-12-11T00:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 1009944,
-  "last_log_update": "2026-12-11T00:00:09.649726182Z",
+  "total_lag": 459462,
+  "last_log_update": "2026-12-11T00:15:09.649287677Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -7262,6 +7262,24 @@
    "crtsh_cert_count": 19,
    "crtsh_earliest_not_before": "2019-01-11T04:02:29Z",
    "verdict": "existing"
+  },
+  {
+   "domain": "go2shell.dev",
+   "label": "go2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "dev",
+   "hosted": false,
+   "first_seen": "2026-12-11T00:01:11.615240291Z",
+   "names": [
+    "*.go2shell.dev",
+    "go2shell.dev"
+   ],
+   "log": "Google PlumbersArms2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 4.104240291,
+   "registered_at": "2026-12-10T23:58:57.792Z",
+   "registrar": "CloudFlare, Inc.",
+   "verdict": "new"
   }
  ]
 }
