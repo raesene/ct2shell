@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T00:45:18Z",
+ "generated_at": "2026-12-11T01:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 246576,
-  "last_log_update": "2026-12-11T00:45:09.637699442Z",
+  "total_lag": 373747,
+  "last_log_update": "2026-12-11T01:00:09.662190128Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -7279,6 +7279,23 @@
    "detection_delay_sec": 4.104240291,
    "registered_at": "2026-12-10T23:58:57.792Z",
    "registrar": "CloudFlare, Inc.",
+   "verdict": "new"
+  },
+  {
+   "domain": "zuul2shell.com",
+   "label": "zuul2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-11T00:48:24.145380063Z",
+   "names": [
+    "www.zuul2shell.com"
+   ],
+   "log": "Geomys Tuscolo2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 0.952380063,
+   "registered_at": "2026-12-09T19:56:41Z",
+   "registrar": "NameCheap, Inc.",
    "verdict": "new"
   }
  ]
