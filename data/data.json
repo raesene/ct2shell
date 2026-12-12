@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T23:01:19Z",
+ "generated_at": "2026-12-12T23:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 787889,
-  "last_log_update": "2026-12-12T23:01:09.603748825Z",
+  "total_lag": 363753,
+  "last_log_update": "2026-12-12T23:15:09.636397877Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -7439,6 +7439,23 @@
    "registered_at": "2026-12-11T08:28:52Z",
    "registrar": "NameCheap, Inc.",
    "verdict": "new"
+  },
+  {
+   "domain": "4root.de",
+   "label": "4root",
+   "matched_suffix": "4root",
+   "public_suffix": "de",
+   "hosted": false,
+   "first_seen": "2026-12-12T23:01:17.277834432Z",
+   "names": [
+    "minigames.4root.de"
+   ],
+   "log": "Geomys Tuscolo2027h1",
+   "issuer": "Let's Encrypt YR1",
+   "detection_delay_sec": 5.284834432,
+   "crtsh_cert_count": 25,
+   "crtsh_earliest_not_before": "2025-11-16T00:00:00Z",
+   "verdict": "existing"
   }
  ]
 }
