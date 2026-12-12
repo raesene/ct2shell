@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T21:00:19Z",
+ "generated_at": "2026-12-12T21:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 11672,
-  "last_log_update": "2026-12-12T21:00:09.639691927Z",
+  "total_lag": 344488,
+  "last_log_update": "2026-12-12T21:15:09.647141976Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -7421,6 +7421,23 @@
    "detection_delay_sec": 5.437779436,
    "registered_at": "2026-12-12T09:23:13.648Z",
    "registrar": "GoDaddy.com, LLC",
+   "verdict": "new"
+  },
+  {
+   "domain": "sglang2shell.com",
+   "label": "sglang2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-12T21:04:35.682745168Z",
+   "names": [
+    "www.sglang2shell.com"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 3.276745168,
+   "registered_at": "2026-12-11T08:28:52Z",
+   "registrar": "NameCheap, Inc.",
    "verdict": "new"
   }
  ]
