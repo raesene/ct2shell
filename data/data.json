@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T02:15:19Z",
+ "generated_at": "2026-12-12T02:31:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 124488,
-  "last_log_update": "2026-12-12T02:15:09.610233137Z",
+  "total_lag": 29950,
+  "last_log_update": "2026-12-12T02:31:09.65859625Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -7367,6 +7367,23 @@
    "detection_delay_sec": 6.215113809,
    "crtsh_cert_count": 27,
    "crtsh_earliest_not_before": "2024-09-06T00:08:51Z",
+   "verdict": "existing"
+  },
+  {
+   "domain": "crypt2shell.com.ph",
+   "label": "crypt2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com.ph",
+   "hosted": false,
+   "first_seen": "2026-12-12T02:16:41.185292809Z",
+   "names": [
+    "crypt2shell.com.ph"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 1.567292809,
+   "crtsh_cert_count": 3,
+   "crtsh_earliest_not_before": "2026-08-02T23:43:46Z",
    "verdict": "existing"
   }
  ]
