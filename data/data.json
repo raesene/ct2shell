@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T07:30:19Z",
+ "generated_at": "2026-12-12T07:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 24605,
-  "last_log_update": "2026-12-12T07:30:09.632696827Z",
+  "total_lag": 22344,
+  "last_log_update": "2026-12-12T07:45:09.658341421Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -7384,6 +7384,25 @@
    "detection_delay_sec": 1.567292809,
    "crtsh_cert_count": 3,
    "crtsh_earliest_not_before": "2026-08-02T23:43:46Z",
+   "verdict": "existing"
+  },
+  {
+   "domain": "4root.com.br",
+   "label": "4root",
+   "matched_suffix": "4root",
+   "public_suffix": "com.br",
+   "hosted": false,
+   "first_seen": "2026-12-12T07:33:56.030808006Z",
+   "names": [
+    "4root.com.br",
+    "www.4root.com.br"
+   ],
+   "log": "IPng Networks Halloumi2027h1",
+   "issuer": "Let's Encrypt YR1",
+   "detection_delay_sec": 4.119808006,
+   "registered_at": "2026-08-06T19:06:25Z",
+   "crtsh_cert_count": 1,
+   "crtsh_earliest_not_before": "2026-08-13T18:08:44Z",
    "verdict": "existing"
   }
  ]
