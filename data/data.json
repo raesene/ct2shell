@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T15:45:19Z",
+ "generated_at": "2026-12-13T16:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 20672,
-  "last_log_update": "2026-12-13T15:45:09.643076334Z",
+  "total_lag": 24362,
+  "last_log_update": "2026-12-13T16:00:09.664009775Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -7531,6 +7531,26 @@
    "registrar": "Cloudflare, Inc.",
    "crtsh_cert_count": 0,
    "verdict": "dormant"
+  },
+  {
+   "domain": "react2shell.info",
+   "label": "react2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "info",
+   "hosted": false,
+   "first_seen": "2026-12-13T15:53:33.569761238Z",
+   "names": [
+    "*.react2shell.info",
+    "react2shell.info"
+   ],
+   "log": "DigiCert Wyvern2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 2.315761238,
+   "registered_at": "2025-12-08T09:49:11.177Z",
+   "registrar": "Key-Systems GmbH",
+   "crtsh_cert_count": 9,
+   "crtsh_earliest_not_before": "2025-12-08T09:36:40Z",
+   "verdict": "existing"
   }
  ]
 }
