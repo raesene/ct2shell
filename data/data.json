@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T02:45:19Z",
+ "generated_at": "2026-12-14T03:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 53346,
-  "last_log_update": "2026-12-14T02:45:09.558371078Z",
+  "total_lag": 43674,
+  "last_log_update": "2026-12-14T03:00:09.652116849Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -7570,6 +7570,26 @@
    "registrar": "Automattic Inc.",
    "crtsh_cert_count": 36,
    "crtsh_earliest_not_before": "2016-01-27T13:30:00Z",
+   "verdict": "existing"
+  },
+  {
+   "domain": "token2shell.com",
+   "label": "token2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-14T02:42:29.711919454Z",
+   "names": [
+    "*.token2shell.com",
+    "token2shell.com"
+   ],
+   "log": "DigiCert Wyvern2027h1",
+   "issuer": "Sectigo Limited Sectigo Public Server Authentication CA DV R36",
+   "detection_delay_sec": 1.813919454,
+   "registered_at": "2008-11-12T20:11:25Z",
+   "registrar": "IONOS SE",
+   "crtsh_cert_count": 150,
+   "crtsh_earliest_not_before": "2018-02-06T00:00:00Z",
    "verdict": "existing"
   }
  ]
