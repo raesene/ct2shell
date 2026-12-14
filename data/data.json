@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T22:00:19Z",
+ "generated_at": "2026-12-14T22:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 9013,
-  "last_log_update": "2026-12-14T22:00:09.659503746Z",
+  "total_lag": 273161,
+  "last_log_update": "2026-12-14T22:15:09.659216417Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -7626,6 +7626,26 @@
    "detection_delay_sec": 2.514576332,
    "crtsh_cert_count": 3,
    "crtsh_earliest_not_before": "2026-08-18T15:20:29Z",
+   "verdict": "existing"
+  },
+  {
+   "domain": "kindarails2shell.com",
+   "label": "kindarails2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-14T21:56:32.989501685Z",
+   "names": [
+    "*.kindarails2shell.com",
+    "kindarails2shell.com"
+   ],
+   "log": "IPng Networks Halloumi2027h1",
+   "issuer": "Google Trust Services WE1",
+   "detection_delay_sec": 3.626501685,
+   "registered_at": "2026-07-22T15:17:41Z",
+   "registrar": "NameCheap, Inc.",
+   "crtsh_cert_count": 3,
+   "crtsh_earliest_not_before": "2026-08-18T11:28:00Z",
    "verdict": "existing"
   }
  ]
