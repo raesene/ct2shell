@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T17:15:19Z",
+ "generated_at": "2026-12-14T17:30:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 27303,
-  "last_log_update": "2026-12-14T17:15:09.650178705Z",
+  "total_lag": 5599,
+  "last_log_update": "2026-12-14T17:30:09.662051495Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -7609,6 +7609,24 @@
    "registered_at": "2026-12-14T14:57:04Z",
    "registrar": "Cloudflare, Inc.",
    "verdict": "new"
+  },
+  {
+   "domain": "origin404root.workers.dev",
+   "label": "origin404root",
+   "matched_suffix": "4root",
+   "public_suffix": "workers.dev",
+   "hosted": true,
+   "first_seen": "2026-12-14T17:20:47.820576332Z",
+   "names": [
+    "*.origin404root.workers.dev",
+    "origin404root.workers.dev"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Google Trust Services WE1",
+   "detection_delay_sec": 2.514576332,
+   "crtsh_cert_count": 3,
+   "crtsh_earliest_not_before": "2026-08-18T15:20:29Z",
+   "verdict": "existing"
   }
  ]
 }
