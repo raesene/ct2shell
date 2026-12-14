@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T15:00:19Z",
+ "generated_at": "2026-12-14T15:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 22508,
-  "last_log_update": "2026-12-14T15:00:09.626381023Z",
+  "total_lag": 248032,
+  "last_log_update": "2026-12-14T15:15:09.663661776Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -7591,6 +7591,24 @@
    "crtsh_cert_count": 150,
    "crtsh_earliest_not_before": "2018-02-06T00:00:00Z",
    "verdict": "existing"
+  },
+  {
+   "domain": "isit2shell.com",
+   "label": "isit2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-14T14:59:15.330086472Z",
+   "names": [
+    "*.isit2shell.com",
+    "isit2shell.com"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 3.939086472,
+   "registered_at": "2026-12-14T14:57:04Z",
+   "registrar": "Cloudflare, Inc.",
+   "verdict": "new"
   }
  ]
 }
