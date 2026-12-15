@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T05:00:19Z",
+ "generated_at": "2026-12-15T05:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 23947,
-  "last_log_update": "2026-12-15T05:00:09.594046339Z",
+  "total_lag": 277730,
+  "last_log_update": "2026-12-15T05:15:09.650374692Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -7665,6 +7665,26 @@
    "registered_at": "2026-12-15T02:51:43Z",
    "registrar": "Cloudflare, Inc.",
    "verdict": "new"
+  },
+  {
+   "domain": "n4root.com",
+   "label": "n4root",
+   "matched_suffix": "4root",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-15T04:59:07.95196042Z",
+   "names": [
+    "*.n4root.com",
+    "n4root.com"
+   ],
+   "log": "Google PlumbersArms2027h1",
+   "issuer": "Google Trust Services WE1",
+   "detection_delay_sec": 5.77596042,
+   "registered_at": "2026-08-01T14:41:56Z",
+   "registrar": "NameSilo, LLC",
+   "crtsh_cert_count": 10,
+   "crtsh_earliest_not_before": "2018-07-05T18:59:29Z",
+   "verdict": "existing"
   }
  ]
 }
