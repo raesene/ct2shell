@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T02:45:19Z",
+ "generated_at": "2026-12-15T03:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 8174,
-  "last_log_update": "2026-12-15T02:45:09.651297893Z",
+  "total_lag": 8317,
+  "last_log_update": "2026-12-15T03:00:09.526056824Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -7647,6 +7647,24 @@
    "crtsh_cert_count": 3,
    "crtsh_earliest_not_before": "2026-08-18T11:28:00Z",
    "verdict": "existing"
+  },
+  {
+   "domain": "oracle24shell.com",
+   "label": "oracle24shell",
+   "matched_suffix": "4shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-15T02:53:56.205696326Z",
+   "names": [
+    "*.oracle24shell.com",
+    "oracle24shell.com"
+   ],
+   "log": "Geomys Tuscolo2027h1",
+   "issuer": "Google Trust Services WE1",
+   "detection_delay_sec": 2.613696326,
+   "registered_at": "2026-12-15T02:51:43Z",
+   "registrar": "Cloudflare, Inc.",
+   "verdict": "new"
   }
  ]
 }
