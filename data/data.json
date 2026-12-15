@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T22:45:19Z",
+ "generated_at": "2026-12-15T23:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 7355,
-  "last_log_update": "2026-12-15T22:45:09.599036348Z",
+  "total_lag": 5254,
+  "last_log_update": "2026-12-15T23:00:09.560361597Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -7736,6 +7736,24 @@
    "registered_at": "2026-12-15T12:00:43Z",
    "registrar": "GoDaddy.com, LLC",
    "verdict": "new"
+  },
+  {
+   "domain": "h4root.ru",
+   "label": "h4root",
+   "matched_suffix": "4root",
+   "public_suffix": "ru",
+   "hosted": false,
+   "first_seen": "2026-12-15T22:54:46.676714649Z",
+   "names": [
+    "*.h4root.ru",
+    "h4root.ru"
+   ],
+   "log": "Google ParcelYard2027h1",
+   "issuer": "Google Trust Services WE1",
+   "detection_delay_sec": 3.599714649,
+   "crtsh_cert_count": 9,
+   "crtsh_earliest_not_before": "2025-12-24T16:58:24Z",
+   "verdict": "existing"
   }
  ]
 }
