@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T22:15:19Z",
+ "generated_at": "2026-12-15T22:30:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 257111,
-  "last_log_update": "2026-12-15T22:15:09.639107361Z",
+  "total_lag": 10263,
+  "last_log_update": "2026-12-15T22:30:09.658668505Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -7718,6 +7718,23 @@
    "detection_delay_sec": 1.485195519,
    "registered_at": "2026-12-15T15:36:01Z",
    "registrar": "Squarespace Domains LLC",
+   "verdict": "new"
+  },
+  {
+   "domain": "santa4shell.com",
+   "label": "santa4shell",
+   "matched_suffix": "4shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-15T22:22:57.558185265Z",
+   "names": [
+    "santa4shell.com"
+   ],
+   "log": "DigiCert Sphinx2027h2",
+   "issuer": "GoDaddy.com GoDaddy TLS Intermediate CA DV - R1v1",
+   "detection_delay_sec": 1.3241852650000001,
+   "registered_at": "2026-12-15T12:00:43Z",
+   "registrar": "GoDaddy.com, LLC",
    "verdict": "new"
   }
  ]
