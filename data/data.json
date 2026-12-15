@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T15:31:19Z",
+ "generated_at": "2026-12-15T15:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 67,
-  "total_lag": 5653,
-  "last_log_update": "2026-12-15T15:31:09.557563116Z",
+  "total_lag": 10094,
+  "last_log_update": "2026-12-15T15:45:19.621410325Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -7702,6 +7702,23 @@
    "detection_delay_sec": 3.639109392,
    "crtsh_cert_count": 0,
    "verdict": "likely_new"
+  },
+  {
+   "domain": "rte62shell.com",
+   "label": "rte62shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-15T15:37:25.038195519Z",
+   "names": [
+    "www.rte62shell.com"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Let's Encrypt YR2",
+   "detection_delay_sec": 1.485195519,
+   "registered_at": "2026-12-15T15:36:01Z",
+   "registrar": "Squarespace Domains LLC",
+   "verdict": "new"
   }
  ]
 }
