@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T09:00:19Z",
+ "generated_at": "2026-12-16T09:16:20Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 66,
-  "total_lag": 22690,
-  "last_log_update": "2026-12-16T09:00:09.645011338Z",
+  "total_lag": 358909,
+  "last_log_update": "2026-12-16T09:16:19.636409328Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -7790,6 +7790,24 @@
    "registered_at": "2026-12-15T12:00:43Z",
    "registrar": "GoDaddy.com, LLC",
    "verdict": "new"
+  },
+  {
+   "domain": "doc2root.net",
+   "label": "doc2root",
+   "matched_suffix": "2root",
+   "public_suffix": "net",
+   "hosted": false,
+   "first_seen": "2026-12-16T09:07:01.515383565Z",
+   "names": [
+    "doc2root.net",
+    "tasklog.doc2root.net"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Let's Encrypt YR2",
+   "detection_delay_sec": 1.415383565,
+   "registered_at": "2007-07-03T12:32:39Z",
+   "registrar": "GMO Internet Group, Inc. d/b/a Onamae.com",
+   "verdict": "existing"
   }
  ]
 }
