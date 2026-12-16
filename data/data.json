@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T13:31:19Z",
+ "generated_at": "2026-12-16T13:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 66,
-  "total_lag": 5574,
-  "last_log_update": "2026-12-16T13:31:09.598397753Z",
+  "total_lag": 7297,
+  "last_log_update": "2026-12-16T13:45:09.663632583Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -7808,6 +7808,24 @@
    "registered_at": "2007-07-03T12:32:39Z",
    "registrar": "GMO Internet Group, Inc. d/b/a Onamae.com",
    "verdict": "existing"
+  },
+  {
+   "domain": "excel2shell.com",
+   "label": "excel2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-16T13:39:57.986088695Z",
+   "names": [
+    "*.excel2shell.com",
+    "excel2shell.com"
+   ],
+   "log": "IPng Networks Gouda2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 2.692088695,
+   "registered_at": "2026-12-16T13:37:48Z",
+   "registrar": "Cloudflare, Inc.",
+   "verdict": "new"
   }
  ]
 }
