@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T17:45:19Z",
+ "generated_at": "2026-12-16T18:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 66,
-  "total_lag": 14147,
-  "last_log_update": "2026-12-16T17:45:09.63538306Z",
+  "total_lag": 10697,
+  "last_log_update": "2026-12-16T18:00:09.590521214Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -7826,6 +7826,59 @@
    "registered_at": "2026-12-16T13:37:48Z",
    "registrar": "Cloudflare, Inc.",
    "verdict": "new"
+  },
+  {
+   "domain": "ghost2shell.direct.quickconnect.cn",
+   "label": "ghost2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "direct.quickconnect.cn",
+   "hosted": true,
+   "first_seen": "2026-12-16T17:49:23.321061529Z",
+   "names": [
+    "*.ghost2shell.direct.quickconnect.cn",
+    "ghost2shell.direct.quickconnect.cn"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Let's Encrypt YR2",
+   "detection_delay_sec": 1.507061529,
+   "verdict": "bulk",
+   "base_verdict": "unknown",
+   "bulk_group_size": 3
+  },
+  {
+   "domain": "ghost2shell.synology.me",
+   "label": "ghost2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "synology.me",
+   "hosted": true,
+   "first_seen": "2026-12-16T17:50:32.825206066Z",
+   "names": [
+    "ghost2shell.synology.me"
+   ],
+   "log": "IPng Networks Gouda2027h1",
+   "issuer": "Let's Encrypt YR2",
+   "detection_delay_sec": 5.531206066,
+   "verdict": "bulk",
+   "base_verdict": "unknown",
+   "bulk_group_size": 3
+  },
+  {
+   "domain": "ghost2shell.direct.quickconnect.to",
+   "label": "ghost2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "direct.quickconnect.to",
+   "hosted": true,
+   "first_seen": "2026-12-16T17:51:57.607158745Z",
+   "names": [
+    "*.ghost2shell.direct.quickconnect.to",
+    "ghost2shell.direct.quickconnect.to"
+   ],
+   "log": "Google PlumbersArms2027h1",
+   "issuer": "Let's Encrypt YR2",
+   "detection_delay_sec": 3.217158745,
+   "verdict": "bulk",
+   "base_verdict": "unknown",
+   "bulk_group_size": 3
   }
  ]
 }
