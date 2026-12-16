@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T07:30:19Z",
+ "generated_at": "2026-12-16T07:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 66,
-  "total_lag": 32968,
-  "last_log_update": "2026-12-16T07:30:09.630561256Z",
+  "total_lag": 33976,
+  "last_log_update": "2026-12-16T07:45:09.600361189Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -7773,6 +7773,23 @@
    "registrar": "Spaceship, Inc.",
    "crtsh_cert_count": 0,
    "verdict": "dormant"
+  },
+  {
+   "domain": "santa2shell.com",
+   "label": "santa2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-16T07:39:22.38245312Z",
+   "names": [
+    "santa2shell.com"
+   ],
+   "log": "DigiCert Sphinx2027h2",
+   "issuer": "GoDaddy.com GoDaddy TLS Intermediate CA DV - R1v1",
+   "detection_delay_sec": 1.41545312,
+   "registered_at": "2026-12-15T12:00:43Z",
+   "registrar": "GoDaddy.com, LLC",
+   "verdict": "new"
   }
  ]
 }
