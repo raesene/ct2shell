@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T20:15:19Z",
+ "generated_at": "2026-12-17T20:30:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 436298,
-  "last_log_update": "2026-12-17T20:15:09.631270181Z",
+  "total_lag": 26183,
+  "last_log_update": "2026-12-17T20:30:09.570751955Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -7932,6 +7932,24 @@
    "crtsh_cert_count": 23,
    "crtsh_earliest_not_before": "2019-04-10T04:43:20Z",
    "verdict": "existing"
+  },
+  {
+   "domain": "404root.fun",
+   "label": "404root",
+   "matched_suffix": "4root",
+   "public_suffix": "fun",
+   "hosted": false,
+   "first_seen": "2026-12-17T20:13:37.813040744Z",
+   "names": [
+    "www.404root.fun"
+   ],
+   "log": "DigiCert Wyvern2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 2.107040744,
+   "registered_at": "2026-10-17T00:24:08.328Z",
+   "registrar": "HOSTINGER operations, UAB",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
   }
  ]
 }
