@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T16:46:19Z",
+ "generated_at": "2026-12-17T17:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 8612,
-  "last_log_update": "2026-12-17T16:46:09.636278101Z",
+  "total_lag": 32433,
+  "last_log_update": "2026-12-17T17:00:09.627955095Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -7913,6 +7913,25 @@
    "detection_delay_sec": 2.736130722,
    "crtsh_cert_count": 0,
    "verdict": "likely_new"
+  },
+  {
+   "domain": "4shell.com",
+   "label": "4shell",
+   "matched_suffix": "4shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-17T16:39:50.391159203Z",
+   "names": [
+    "4shell.com"
+   ],
+   "log": "DigiCert Sphinx2027h2",
+   "issuer": "GoDaddy.com GoDaddy TLS Intermediate CA DV - R1v1",
+   "detection_delay_sec": 1.518159203,
+   "registered_at": "2019-04-01T18:42:02Z",
+   "registrar": "GoDaddy.com, LLC",
+   "crtsh_cert_count": 23,
+   "crtsh_earliest_not_before": "2019-04-10T04:43:20Z",
+   "verdict": "existing"
   }
  ]
 }
