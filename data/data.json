@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T09:45:19Z",
+ "generated_at": "2026-12-17T10:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 4890,
-  "last_log_update": "2026-12-17T09:45:09.599624724Z",
+  "total_lag": 11963,
+  "last_log_update": "2026-12-17T10:00:19.648552242Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -7896,6 +7896,23 @@
    "registered_at": "2026-12-16T22:09:17Z",
    "registrar": "GoDaddy.com, LLC",
    "verdict": "new"
+  },
+  {
+   "domain": "java4shell.de",
+   "label": "java4shell",
+   "matched_suffix": "4shell",
+   "public_suffix": "de",
+   "hosted": false,
+   "first_seen": "2026-12-17T09:51:46.674130722Z",
+   "names": [
+    "*.java4shell.de",
+    "java4shell.de"
+   ],
+   "log": "Google PlumbersArms2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 2.736130722,
+   "crtsh_cert_count": 0,
+   "verdict": "likely_new"
   }
  ]
 }
