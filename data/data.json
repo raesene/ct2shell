@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T11:31:19Z",
+ "generated_at": "2026-12-18T11:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 9778,
-  "last_log_update": "2026-12-18T11:31:19.587392604Z",
+  "total_lag": 44300,
+  "last_log_update": "2026-12-18T11:45:09.639812598Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -7968,6 +7968,23 @@
    "registered_at": "2014-06-01T12:09:14Z",
    "registrar": "Registrar of Domain Names REG.RU LLC",
    "verdict": "existing"
+  },
+  {
+   "domain": "db22shell.com",
+   "label": "db22shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-18T11:31:09.502329663Z",
+   "names": [
+    "db22shell.com"
+   ],
+   "log": "DigiCert Sphinx2027h2",
+   "issuer": "GoDaddy.com GoDaddy TLS Intermediate CA DV - R1v1",
+   "detection_delay_sec": 1.327329663,
+   "registered_at": "2026-12-18T09:35:33Z",
+   "registrar": "GoDaddy.com, LLC",
+   "verdict": "new"
   }
  ]
 }
