@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T00:00:19Z",
+ "generated_at": "2026-12-18T00:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 9051,
-  "last_log_update": "2026-12-18T00:00:09.647714589Z",
+  "total_lag": 466685,
+  "last_log_update": "2026-12-18T00:15:09.632162074Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -7950,6 +7950,24 @@
    "registrar": "HOSTINGER operations, UAB",
    "crtsh_cert_count": 0,
    "verdict": "dormant"
+  },
+  {
+   "domain": "tc4shell.com",
+   "label": "tc4shell",
+   "matched_suffix": "4shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-18T00:06:31.876417326Z",
+   "names": [
+    "tc4shell.com",
+    "www.tc4shell.com"
+   ],
+   "log": "Google PlumbersArms2027h1",
+   "issuer": "Let's Encrypt YR2",
+   "detection_delay_sec": 4.053417326,
+   "registered_at": "2014-06-01T12:09:14Z",
+   "registrar": "Registrar of Domain Names REG.RU LLC",
+   "verdict": "existing"
   }
  ]
 }
