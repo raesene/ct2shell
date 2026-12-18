@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T19:45:19Z",
+ "generated_at": "2026-12-18T20:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 31433,
-  "last_log_update": "2026-12-18T19:45:09.664327249Z",
+  "total_lag": 11874,
+  "last_log_update": "2026-12-18T20:00:09.645963994Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -8025,6 +8025,44 @@
    "crtsh_cert_count": 38,
    "crtsh_earliest_not_before": "2016-11-12T00:00:00Z",
    "verdict": "existing"
+  },
+  {
+   "domain": "crypt2shell.com",
+   "label": "crypt2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-18T19:45:09.437895039Z",
+   "names": [
+    "*.crypt2shell.com",
+    "crypt2shell.com"
+   ],
+   "log": "Geomys Tuscolo2027h1",
+   "issuer": "Google Trust Services WE6",
+   "detection_delay_sec": 1.045895039,
+   "registered_at": "2021-11-25T11:39:47Z",
+   "registrar": "Cloudflare, Inc.",
+   "crtsh_cert_count": 66,
+   "crtsh_earliest_not_before": "2022-05-09T16:29:49Z",
+   "verdict": "existing"
+  },
+  {
+   "domain": "roll4root.com",
+   "label": "roll4root",
+   "matched_suffix": "4root",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-18T19:55:47.006878287Z",
+   "names": [
+    "*.roll4root.com",
+    "roll4root.com"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Sectigo Limited Sectigo Public Server Authentication CA DV E30",
+   "detection_delay_sec": 2.276878287,
+   "registered_at": "2026-12-18T19:53:35Z",
+   "registrar": "Cloudflare, Inc.",
+   "verdict": "new"
   }
  ]
 }
