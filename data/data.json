@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T17:00:19Z",
+ "generated_at": "2026-12-18T17:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 6997,
-  "last_log_update": "2026-12-18T17:00:19.618974268Z",
+  "total_lag": 402103,
+  "last_log_update": "2026-12-18T17:15:09.646359548Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -7985,6 +7985,26 @@
    "registered_at": "2026-12-18T09:35:33Z",
    "registrar": "GoDaddy.com, LLC",
    "verdict": "new"
+  },
+  {
+   "domain": "react2shell.bet",
+   "label": "react2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "bet",
+   "hosted": false,
+   "first_seen": "2026-12-18T17:00:50.425986682Z",
+   "names": [
+    "*.react2shell.bet",
+    "react2shell.bet"
+   ],
+   "log": "Google ParcelYard2027h1",
+   "issuer": "Google Trust Services WE1",
+   "detection_delay_sec": 1.772986682,
+   "registered_at": "2026-08-18T14:10:01.464Z",
+   "registrar": "Dynadot Inc",
+   "crtsh_cert_count": 3,
+   "crtsh_earliest_not_before": "2026-08-19T10:38:48Z",
+   "verdict": "existing"
   }
  ]
 }
