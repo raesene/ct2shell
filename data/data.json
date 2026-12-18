@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T17:30:19Z",
+ "generated_at": "2026-12-18T17:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 6644,
-  "last_log_update": "2026-12-18T17:30:09.644803255Z",
+  "total_lag": 10249,
+  "last_log_update": "2026-12-18T17:45:09.638922208Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -8004,6 +8004,26 @@
    "registrar": "Dynadot Inc",
    "crtsh_cert_count": 3,
    "crtsh_earliest_not_before": "2026-08-19T10:38:48Z",
+   "verdict": "existing"
+  },
+  {
+   "domain": "how2root.net",
+   "label": "how2root",
+   "matched_suffix": "2root",
+   "public_suffix": "net",
+   "hosted": false,
+   "first_seen": "2026-12-18T17:38:52.065054806Z",
+   "names": [
+    "*.how2root.net",
+    "how2root.net"
+   ],
+   "log": "Google ParcelYard2027h1",
+   "issuer": "Google Trust Services WE1",
+   "detection_delay_sec": 3.441054806,
+   "registered_at": "2025-06-01T07:11:45Z",
+   "registrar": "Eranet International Limited",
+   "crtsh_cert_count": 38,
+   "crtsh_earliest_not_before": "2016-11-12T00:00:00Z",
    "verdict": "existing"
   }
  ]
