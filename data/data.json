@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T19:00:19Z",
+ "generated_at": "2026-12-19T19:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 9401,
-  "last_log_update": "2026-12-19T19:00:09.360287561Z",
+  "total_lag": 283909,
+  "last_log_update": "2026-12-19T19:15:09.621120622Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -8410,6 +8410,25 @@
    "crtsh_cert_count": 62,
    "crtsh_earliest_not_before": "2020-05-22T00:00:00Z",
    "verdict": "existing"
+  },
+  {
+   "domain": "next2shell.com",
+   "label": "next2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-19T19:07:19.589807452Z",
+   "names": [
+    "*.next2shell.com",
+    "next2shell.com"
+   ],
+   "log": "IPng Networks Gouda2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 3.296807452,
+   "registered_at": "2026-10-21T18:27:40Z",
+   "registrar": "Cloudflare, Inc.",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
   }
  ]
 }
