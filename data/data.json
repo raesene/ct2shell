@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T09:45:19Z",
+ "generated_at": "2026-12-19T10:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 13231,
-  "last_log_update": "2026-12-19T09:45:19.5520136Z",
+  "total_lag": 30446,
+  "last_log_update": "2026-12-19T10:00:19.442074612Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -8171,6 +8171,23 @@
    "issuer": "Let's Encrypt YE2",
    "detection_delay_sec": 2.3872181709999998,
    "verdict": "unknown"
+  },
+  {
+   "domain": "slop2shell.ai",
+   "label": "slop2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "ai",
+   "hosted": false,
+   "first_seen": "2026-12-19T09:51:48.858264679Z",
+   "names": [
+    "slop2shell.ai"
+   ],
+   "log": "DigiCert Sphinx2027h2",
+   "issuer": "GoDaddy.com GoDaddy TLS Intermediate CA DV - R1v1",
+   "detection_delay_sec": 1.480264679,
+   "registered_at": "2026-12-19T09:26:54.479Z",
+   "registrar": "GoDaddy.com, LLC",
+   "verdict": "new"
   }
  ]
 }
