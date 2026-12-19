@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T07:00:19Z",
+ "generated_at": "2026-12-19T07:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 21714,
-  "last_log_update": "2026-12-19T07:00:09.638092894Z",
+  "total_lag": 463649,
+  "last_log_update": "2026-12-19T07:15:09.583841254Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -8134,6 +8134,25 @@
    "detection_delay_sec": 2.718100523,
    "registered_at": "2026-10-21T06:54:13.655Z",
    "registrar": "Spaceship, Inc.",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
+  },
+  {
+   "domain": "php2shell.net",
+   "label": "php2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "net",
+   "hosted": false,
+   "first_seen": "2026-12-19T07:05:16.060674207Z",
+   "names": [
+    "*.php2shell.net",
+    "php2shell.net"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 1.643674207,
+   "registered_at": "2026-10-21T05:20:22Z",
+   "registrar": "Cloudflare, Inc.",
    "crtsh_cert_count": 0,
    "verdict": "dormant"
   }
