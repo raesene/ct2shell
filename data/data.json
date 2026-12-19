@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T15:30:19Z",
+ "generated_at": "2026-12-19T15:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 30083,
-  "last_log_update": "2026-12-19T15:30:09.651662284Z",
+  "total_lag": 24597,
+  "last_log_update": "2026-12-19T15:45:09.655150045Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -8221,6 +8221,23 @@
    "log": "DigiCert Sphinx2027h1",
    "issuer": "Let's Encrypt YE1",
    "detection_delay_sec": 1.447243658,
+   "crtsh_cert_count": 0,
+   "verdict": "likely_new"
+  },
+  {
+   "domain": "php2shell.io",
+   "label": "php2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "io",
+   "hosted": false,
+   "first_seen": "2026-12-19T15:34:44.856800216Z",
+   "names": [
+    "*.php2shell.io",
+    "php2shell.io"
+   ],
+   "log": "Geomys Tuscolo2027h1",
+   "issuer": "Google Trust Services WR1",
+   "detection_delay_sec": 4.264800216,
    "crtsh_cert_count": 0,
    "verdict": "likely_new"
   }
