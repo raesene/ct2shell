@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T18:15:19Z",
+ "generated_at": "2026-12-19T18:30:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 408045,
-  "last_log_update": "2026-12-19T18:15:09.634954156Z",
+  "total_lag": 6221,
+  "last_log_update": "2026-12-19T18:30:09.448101022Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -8331,6 +8331,62 @@
    "log": "DigiCert Wyvern2027h1",
    "issuer": "Let's Encrypt YE2",
    "detection_delay_sec": 1.5585456629999999,
+   "verdict": "bulk",
+   "base_verdict": "unknown",
+   "bulk_group_size": 3
+  },
+  {
+   "domain": "php2shell.pages.dev",
+   "label": "php2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "pages.dev",
+   "hosted": true,
+   "first_seen": "2026-12-19T18:12:50.633951392Z",
+   "names": [
+    "*.php2shell.pages.dev",
+    "php2shell.pages.dev"
+   ],
+   "log": "Geomys Tuscolo2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 4.041951392,
+   "verdict": "bulk",
+   "base_verdict": "unknown",
+   "bulk_group_size": 3
+  },
+  {
+   "domain": "php2shell.app",
+   "label": "php2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "app",
+   "hosted": false,
+   "first_seen": "2026-12-19T18:22:56.751444733Z",
+   "names": [
+    "*.php2shell.app",
+    "php2shell.app"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Google Trust Services WR1",
+   "detection_delay_sec": 1.564444733,
+   "registered_at": "2026-10-21T17:18:45.088Z",
+   "registrar": "CloudFlare, Inc.",
+   "verdict": "existing",
+   "bulk_group_size": 4
+  },
+  {
+   "domain": "php2shell.si",
+   "label": "php2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "si",
+   "hosted": false,
+   "first_seen": "2026-12-19T18:24:02.490706783Z",
+   "names": [
+    "*.php2shell.si",
+    "php2shell.si"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 1.5427067829999999,
+   "registrar": "Atom.com Domains LLC",
    "verdict": "bulk",
    "base_verdict": "unknown",
    "bulk_group_size": 3
