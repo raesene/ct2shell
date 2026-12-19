@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T18:00:19Z",
+ "generated_at": "2026-12-19T18:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 4941,
-  "last_log_update": "2026-12-19T18:00:09.6091094Z",
+  "total_lag": 408045,
+  "last_log_update": "2026-12-19T18:15:09.634954156Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -8297,6 +8297,43 @@
    "registrar": "Groupe PulseHeberg",
    "crtsh_cert_count": 0,
    "verdict": "dormant"
+  },
+  {
+   "domain": "jenkins2shell.com",
+   "label": "jenkins2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-19T17:58:34.875489439Z",
+   "names": [
+    "*.jenkins2shell.com",
+    "jenkins2shell.com"
+   ],
+   "log": "Google ParcelYard2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 2.200489439,
+   "registered_at": "2026-10-21T18:28:51Z",
+   "registrar": "Cloudflare, Inc.",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
+  },
+  {
+   "domain": "php2shell.eu",
+   "label": "php2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "eu",
+   "hosted": false,
+   "first_seen": "2026-12-19T18:11:35.170545663Z",
+   "names": [
+    "*.php2shell.eu",
+    "php2shell.eu"
+   ],
+   "log": "DigiCert Wyvern2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 1.5585456629999999,
+   "verdict": "bulk",
+   "base_verdict": "unknown",
+   "bulk_group_size": 3
   }
  ]
 }
