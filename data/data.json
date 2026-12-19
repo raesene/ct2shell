@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T06:30:19Z",
+ "generated_at": "2026-12-19T06:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 29912,
-  "last_log_update": "2026-12-19T06:30:09.544651624Z",
+  "total_lag": 21485,
+  "last_log_update": "2026-12-19T06:45:19.660305208Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -8117,6 +8117,25 @@
    "registered_at": "2026-10-21T05:21:24.906Z",
    "registrar": "Cloudflare, Inc",
    "verdict": "existing"
+  },
+  {
+   "domain": "php2shell.dev",
+   "label": "php2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "dev",
+   "hosted": false,
+   "first_seen": "2026-12-19T06:34:35.527100523Z",
+   "names": [
+    "*.php2shell.dev",
+    "php2shell.dev"
+   ],
+   "log": "Google ParcelYard2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 2.718100523,
+   "registered_at": "2026-10-21T06:54:13.655Z",
+   "registrar": "Spaceship, Inc.",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
   }
  ]
 }
