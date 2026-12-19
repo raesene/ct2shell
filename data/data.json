@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T06:00:19Z",
+ "generated_at": "2026-12-19T06:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 21775,
-  "last_log_update": "2026-12-19T06:00:09.638628455Z",
+  "total_lag": 327984,
+  "last_log_update": "2026-12-19T06:15:09.531497348Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -8079,6 +8079,43 @@
    "detection_delay_sec": 2.408022366,
    "registered_at": "2020-12-17T13:05:26Z",
    "registrar": "Wix.com Ltd.",
+   "verdict": "existing"
+  },
+  {
+   "domain": "php2shell.org",
+   "label": "php2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "org",
+   "hosted": false,
+   "first_seen": "2026-12-19T05:56:42.348108982Z",
+   "names": [
+    "*.php2shell.org",
+    "php2shell.org"
+   ],
+   "log": "Google PlumbersArms2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 3.285108982,
+   "registered_at": "2026-10-21T05:19:48.213Z",
+   "registrar": "Cloudflare, Inc.",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
+  },
+  {
+   "domain": "php2shell.info",
+   "label": "php2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "info",
+   "hosted": false,
+   "first_seen": "2026-12-19T06:04:55.573175512Z",
+   "names": [
+    "*.php2shell.info",
+    "php2shell.info"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 2.478175512,
+   "registered_at": "2026-10-21T05:21:24.906Z",
+   "registrar": "Cloudflare, Inc",
    "verdict": "existing"
   }
  ]
