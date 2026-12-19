@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T02:30:19Z",
+ "generated_at": "2026-12-19T02:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 13780,
-  "last_log_update": "2026-12-19T02:30:09.651540479Z",
+  "total_lag": 14808,
+  "last_log_update": "2026-12-19T02:45:09.524993296Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -8063,6 +8063,23 @@
    "registered_at": "2026-12-18T19:53:35Z",
    "registrar": "Cloudflare, Inc.",
    "verdict": "new"
+  },
+  {
+   "domain": "acute2root.com",
+   "label": "acute2root",
+   "matched_suffix": "2root",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-19T02:37:20.848022366Z",
+   "names": [
+    "courses.acute2root.com"
+   ],
+   "log": "DigiCert Wyvern2027h1",
+   "issuer": "Google Trust Services WR1",
+   "detection_delay_sec": 2.408022366,
+   "registered_at": "2020-12-17T13:05:26Z",
+   "registrar": "Wix.com Ltd.",
+   "verdict": "existing"
   }
  ]
 }
