@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T17:15:19Z",
+ "generated_at": "2026-12-19T17:30:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 464159,
-  "last_log_update": "2026-12-19T17:15:09.624297821Z",
+  "total_lag": 19387,
+  "last_log_update": "2026-12-19T17:30:09.64368868Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -8276,6 +8276,25 @@
    "detection_delay_sec": 0.993549459,
    "registered_at": "2026-10-21T16:39:36.944Z",
    "registrar": "NAMECHEAP",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
+  },
+  {
+   "domain": "php2shell.fr",
+   "label": "php2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "fr",
+   "hosted": false,
+   "first_seen": "2026-12-19T17:16:59.619191464Z",
+   "names": [
+    "*.php2shell.fr",
+    "php2shell.fr"
+   ],
+   "log": "Google PlumbersArms2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 3.996191464,
+   "registered_at": "2026-10-21T10:54:43.74632Z",
+   "registrar": "Groupe PulseHeberg",
    "crtsh_cert_count": 0,
    "verdict": "dormant"
   }
