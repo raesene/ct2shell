@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T18:45:19Z",
+ "generated_at": "2026-12-19T19:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 10596,
-  "last_log_update": "2026-12-19T18:45:09.640679779Z",
+  "total_lag": 9401,
+  "last_log_update": "2026-12-19T19:00:09.360287561Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -8390,6 +8390,26 @@
    "verdict": "bulk",
    "base_verdict": "unknown",
    "bulk_group_size": 3
+  },
+  {
+   "domain": "ready2root.com",
+   "label": "ready2root",
+   "matched_suffix": "2root",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-19T18:55:00.809034421Z",
+   "names": [
+    "*.ready2root.com",
+    "ready2root.com"
+   ],
+   "log": "Google PlumbersArms2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 2.685034421,
+   "registered_at": "2026-07-05T18:05:10Z",
+   "registrar": "DropCatch.com 1198 LLC",
+   "crtsh_cert_count": 62,
+   "crtsh_earliest_not_before": "2020-05-22T00:00:00Z",
+   "verdict": "existing"
   }
  ]
 }
