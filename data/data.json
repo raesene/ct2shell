@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T10:30:19Z",
+ "generated_at": "2026-12-20T10:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 10266,
-  "last_log_update": "2026-12-20T10:30:09.647859871Z",
+  "total_lag": 5521,
+  "last_log_update": "2026-12-20T10:45:09.658575931Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -8838,6 +8838,25 @@
    "detection_delay_sec": 5.754378351,
    "registered_at": "2026-10-22T10:38:48Z",
    "registrar": "Cloudflare, Inc.",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
+  },
+  {
+   "domain": "php2shell.xyz",
+   "label": "php2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "xyz",
+   "hosted": false,
+   "first_seen": "2026-12-20T10:25:10.006231303Z",
+   "names": [
+    "php2shell.xyz",
+    "www.php2shell.xyz"
+   ],
+   "log": "DigiCert Wyvern2027h1",
+   "issuer": "Let's Encrypt YR2",
+   "detection_delay_sec": 1.583231303,
+   "registered_at": "2026-10-21T10:45:27Z",
+   "registrar": "GoDaddy.com, LLC",
    "crtsh_cert_count": 0,
    "verdict": "dormant"
   }
