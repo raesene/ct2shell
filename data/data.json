@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T02:45:19Z",
+ "generated_at": "2026-12-20T03:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 26322,
-  "last_log_update": "2026-12-20T02:45:09.578198796Z",
+  "total_lag": 13688,
+  "last_log_update": "2026-12-20T03:00:09.656321415Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -8612,6 +8612,44 @@
    "detection_delay_sec": 3.647161157,
    "registered_at": "2026-10-21T22:04:12.807Z",
    "registrar": "Cloudflare, Inc",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
+  },
+  {
+   "domain": "fixphp2shell.com",
+   "label": "fixphp2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-20T02:46:39.553482778Z",
+   "names": [
+    "*.fixphp2shell.com",
+    "fixphp2shell.com"
+   ],
+   "log": "DigiCert Wyvern2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 3.641482778,
+   "registered_at": "2026-10-22T02:31:30Z",
+   "registrar": "Cloudflare, Inc.",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
+  },
+  {
+   "domain": "php2shell.run",
+   "label": "php2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "run",
+   "hosted": false,
+   "first_seen": "2026-12-20T02:54:54.840391489Z",
+   "names": [
+    "*.php2shell.run",
+    "php2shell.run"
+   ],
+   "log": "Google ParcelYard2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 1.480391489,
+   "registered_at": "2026-10-21T15:51:17.485Z",
+   "registrar": "Spaceship, Inc.",
    "crtsh_cert_count": 0,
    "verdict": "dormant"
   }
