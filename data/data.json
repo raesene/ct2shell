@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T17:00:19Z",
+ "generated_at": "2026-12-20T17:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 11607,
-  "last_log_update": "2026-12-20T17:00:09.633830323Z",
+  "total_lag": 464423,
+  "last_log_update": "2026-12-20T17:15:09.65679924Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -9026,6 +9026,24 @@
    "detection_delay_sec": 5.634144268,
    "crtsh_cert_count": 0,
    "verdict": "likely_new"
+  },
+  {
+   "domain": "php2shell.in",
+   "label": "php2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "in",
+   "hosted": false,
+   "first_seen": "2026-12-20T17:02:01.624308419Z",
+   "names": [
+    "php2shell.in"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Google Trust Services WR1",
+   "detection_delay_sec": 2.669308419,
+   "registered_at": "2026-10-22T13:55:44.05Z",
+   "registrar": "GoDaddy",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
   }
  ]
 }
