@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T19:15:19Z",
+ "generated_at": "2026-12-20T19:30:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 359311,
-  "last_log_update": "2026-12-20T19:15:09.651017112Z",
+  "total_lag": 27432,
+  "last_log_update": "2026-12-20T19:30:09.650187892Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -9060,6 +9060,26 @@
    "detection_delay_sec": 4.282945678,
    "crtsh_cert_count": 0,
    "verdict": "likely_new"
+  },
+  {
+   "domain": "galaxynote2root.com",
+   "label": "galaxynote2root",
+   "matched_suffix": "2root",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-20T19:24:56.392545928Z",
+   "names": [
+    "*.galaxynote2root.com",
+    "galaxynote2root.com"
+   ],
+   "log": "Geomys Tuscolo2027h1",
+   "issuer": "Google Trust Services WE6",
+   "detection_delay_sec": 2.800545928,
+   "registered_at": "2026-08-06T14:28:53Z",
+   "registrar": "Dynadot Inc",
+   "crtsh_cert_count": 41,
+   "crtsh_earliest_not_before": "2018-04-12T18:45:20Z",
+   "verdict": "existing"
   }
  ]
 }
