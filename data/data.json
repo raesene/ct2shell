@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T07:30:19Z",
+ "generated_at": "2026-12-20T07:46:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 4254,
-  "last_log_update": "2026-12-20T07:30:19.653616635Z",
+  "total_lag": 14949,
+  "last_log_update": "2026-12-20T07:46:09.664339336Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -8725,6 +8725,25 @@
    "detection_delay_sec": 3.309787319,
    "crtsh_cert_count": 0,
    "verdict": "likely_new"
+  },
+  {
+   "domain": "python2shell.com",
+   "label": "python2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-20T07:31:31.375082318Z",
+   "names": [
+    "python2shell.com",
+    "www.python2shell.com"
+   ],
+   "log": "DigiCert Wyvern2027h1",
+   "issuer": "Let's Encrypt YR2",
+   "detection_delay_sec": 4.536082318,
+   "registered_at": "2026-10-21T08:27:37Z",
+   "registrar": "Spaceship, Inc.",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
   }
  ]
 }
