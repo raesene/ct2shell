@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T12:30:19Z",
+ "generated_at": "2026-12-20T12:46:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 8375,
-  "last_log_update": "2026-12-20T12:30:09.657175941Z",
+  "total_lag": 7014,
+  "last_log_update": "2026-12-20T12:46:09.619074099Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -8915,6 +8915,42 @@
    "detection_delay_sec": 2.363130475,
    "registered_at": "2026-10-22T09:40:57Z",
    "registrar": "Cloudflare, Inc.",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
+  },
+  {
+   "domain": "php2shell.pro",
+   "label": "php2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "pro",
+   "hosted": false,
+   "first_seen": "2026-12-20T12:29:10.101869323Z",
+   "names": [
+    "php2shell.pro"
+   ],
+   "log": "Google ParcelYard2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 3.035869323,
+   "registered_at": "2026-10-22T12:58:17.782Z",
+   "registrar": "PDR Ltd. d/b/a PublicDomainRegistry.com",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
+  },
+  {
+   "domain": "php2shell.kr",
+   "label": "php2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "kr",
+   "hosted": false,
+   "first_seen": "2026-12-20T12:34:46.284369523Z",
+   "names": [
+    "*.php2shell.kr",
+    "php2shell.kr"
+   ],
+   "log": "IPng Networks Gouda2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 4.991369523,
+   "registered_at": "2026-10-21T15:00:00Z",
    "crtsh_cert_count": 0,
    "verdict": "dormant"
   }
