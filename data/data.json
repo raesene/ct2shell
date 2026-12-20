@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T00:15:19Z",
+ "generated_at": "2026-12-20T00:31:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 319645,
-  "last_log_update": "2026-12-20T00:15:09.64100437Z",
+  "total_lag": 31254,
+  "last_log_update": "2026-12-20T00:31:09.652572169Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -8593,6 +8593,25 @@
    "detection_delay_sec": 2.789363122,
    "registered_at": "2026-10-21T22:19:18.514Z",
    "registrar": "Spaceship, Inc.",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
+  },
+  {
+   "domain": "php2shell.ai",
+   "label": "php2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "ai",
+   "hosted": false,
+   "first_seen": "2026-12-20T00:25:27.839161157Z",
+   "names": [
+    "*.php2shell.ai",
+    "php2shell.ai"
+   ],
+   "log": "Geomys Tuscolo2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 3.647161157,
+   "registered_at": "2026-10-21T22:04:12.807Z",
+   "registrar": "Cloudflare, Inc",
    "crtsh_cert_count": 0,
    "verdict": "dormant"
   }
