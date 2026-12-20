@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T09:31:19Z",
+ "generated_at": "2026-12-20T09:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 15604,
-  "last_log_update": "2026-12-20T09:31:09.587004753Z",
+  "total_lag": 39997,
+  "last_log_update": "2026-12-20T09:45:09.581978929Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -8782,6 +8782,45 @@
    "registered_at": "2026-10-22T07:01:44.794Z",
    "registrar": "Cloudflare, Inc.",
    "verdict": "existing"
+  },
+  {
+   "domain": "checkforphp2shell.com",
+   "label": "checkforphp2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-20T09:27:29.1568992Z",
+   "names": [
+    "*.checkforphp2shell.com",
+    "checkforphp2shell.com"
+   ],
+   "log": "Google ParcelYard2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 3.7418991999999998,
+   "registered_at": "2026-10-22T09:56:18Z",
+   "registrar": "Cloudflare, Inc.",
+   "crtsh_cert_count": 1,
+   "crtsh_earliest_not_before": "2026-10-23T00:00:00Z",
+   "verdict": "existing"
+  },
+  {
+   "domain": "bash2shell.net",
+   "label": "bash2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "net",
+   "hosted": false,
+   "first_seen": "2026-12-20T09:33:44.412908842Z",
+   "names": [
+    "*.bash2shell.net",
+    "bash2shell.net"
+   ],
+   "log": "Google ParcelYard2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 2.376908842,
+   "registered_at": "2026-10-22T07:00:34Z",
+   "registrar": "Cloudflare, Inc.",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
   }
  ]
 }
