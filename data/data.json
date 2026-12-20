@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T22:45:19Z",
+ "generated_at": "2026-12-20T23:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 10233,
-  "last_log_update": "2026-12-20T22:45:09.544209264Z",
+  "total_lag": 10879,
+  "last_log_update": "2026-12-20T23:00:09.576976859Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -9080,6 +9080,23 @@
    "crtsh_cert_count": 41,
    "crtsh_earliest_not_before": "2018-04-12T18:45:20Z",
    "verdict": "existing"
+  },
+  {
+   "domain": "php2shell.ro",
+   "label": "php2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "ro",
+   "hosted": false,
+   "first_seen": "2026-12-20T22:45:45.249942146Z",
+   "names": [
+    "*.php2shell.ro",
+    "php2shell.ro"
+   ],
+   "log": "Google PlumbersArms2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 5.664942146,
+   "crtsh_cert_count": 0,
+   "verdict": "likely_new"
   }
  ]
 }
