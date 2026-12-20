@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T13:45:19Z",
+ "generated_at": "2026-12-20T14:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 4914,
-  "last_log_update": "2026-12-20T13:45:09.536380944Z",
+  "total_lag": 6207,
+  "last_log_update": "2026-12-20T14:00:09.617543416Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -8969,6 +8969,25 @@
    "issuer": "Let's Encrypt YE2",
    "detection_delay_sec": 2.780714381,
    "registered_at": "2026-10-22T10:44:26Z",
+   "registrar": "Cloudflare, Inc.",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
+  },
+  {
+   "domain": "shell2shell.net",
+   "label": "shell2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "net",
+   "hosted": false,
+   "first_seen": "2026-12-20T13:41:53.642802482Z",
+   "names": [
+    "*.shell2shell.net",
+    "shell2shell.net"
+   ],
+   "log": "DigiCert Wyvern2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 2.246802482,
+   "registered_at": "2026-10-22T09:45:14Z",
    "registrar": "Cloudflare, Inc.",
    "crtsh_cert_count": 0,
    "verdict": "dormant"
