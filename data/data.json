@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T13:15:19Z",
+ "generated_at": "2026-12-20T13:30:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 361347,
-  "last_log_update": "2026-12-20T13:15:09.639830916Z",
+  "total_lag": 7692,
+  "last_log_update": "2026-12-20T13:30:09.650492349Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -8951,6 +8951,25 @@
    "issuer": "Let's Encrypt YE1",
    "detection_delay_sec": 4.991369523,
    "registered_at": "2026-10-21T15:00:00Z",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
+  },
+  {
+   "domain": "py2shell.com",
+   "label": "py2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-20T13:22:29.547714381Z",
+   "names": [
+    "*.py2shell.com",
+    "py2shell.com"
+   ],
+   "log": "Google ParcelYard2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 2.780714381,
+   "registered_at": "2026-10-22T10:44:26Z",
+   "registrar": "Cloudflare, Inc.",
    "crtsh_cert_count": 0,
    "verdict": "dormant"
   }
