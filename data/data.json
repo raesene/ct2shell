@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T15:45:19Z",
+ "generated_at": "2026-12-21T16:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 8673,
-  "last_log_update": "2026-12-21T15:45:09.647729428Z",
+  "total_lag": 9826,
+  "last_log_update": "2026-12-21T16:00:09.602255383Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -9337,6 +9337,47 @@
    "registrar": "GANDI SAS",
    "crtsh_cert_count": 0,
    "verdict": "dormant"
+  },
+  {
+   "domain": "bud2root.com",
+   "label": "bud2root",
+   "matched_suffix": "2root",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-21T15:47:55.446013489Z",
+   "names": [
+    "bud2root.com",
+    "webmail.bud2root.com",
+    "www.bud2root.com"
+   ],
+   "log": "Google ParcelYard2027h1",
+   "issuer": "Let's Encrypt YR1",
+   "detection_delay_sec": 2.078013489,
+   "registered_at": "2024-05-03T19:34:31Z",
+   "registrar": "Nominus.com LLC",
+   "crtsh_cert_count": 16,
+   "crtsh_earliest_not_before": "2024-05-04T11:56:35Z",
+   "verdict": "existing"
+  },
+  {
+   "domain": "php2shell.live",
+   "label": "php2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "live",
+   "hosted": false,
+   "first_seen": "2026-12-21T15:48:59.812218168Z",
+   "names": [
+    "*.php2shell.live",
+    "php2shell.live"
+   ],
+   "log": "Google PlumbersArms2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 2.102218168,
+   "registered_at": "2026-10-22T14:38:10.597Z",
+   "registrar": "GoDaddy.com, LLC",
+   "crtsh_cert_count": 1,
+   "crtsh_earliest_not_before": "2026-10-23T01:27:57Z",
+   "verdict": "existing"
   }
  ]
 }
