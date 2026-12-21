@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T11:00:19Z",
+ "generated_at": "2026-12-21T11:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 40786,
-  "last_log_update": "2026-12-21T11:00:09.643893994Z",
+  "total_lag": 445680,
+  "last_log_update": "2026-12-21T11:15:19.619962304Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -9318,6 +9318,25 @@
    "crtsh_cert_count": 3,
    "crtsh_earliest_not_before": "2025-12-04T00:38:05Z",
    "verdict": "existing"
+  },
+  {
+   "domain": "php2shell.tw",
+   "label": "php2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "tw",
+   "hosted": false,
+   "first_seen": "2026-12-21T11:06:42.716928679Z",
+   "names": [
+    "*.php2shell.tw",
+    "php2shell.tw"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 1.339928679,
+   "registered_at": "2026-10-22T03:59:57Z",
+   "registrar": "GANDI SAS",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
   }
  ]
 }
