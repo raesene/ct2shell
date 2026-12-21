@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T17:15:19Z",
+ "generated_at": "2026-12-21T17:31:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 481219,
-  "last_log_update": "2026-12-21T17:15:09.66096101Z",
+  "total_lag": 21989,
+  "last_log_update": "2026-12-21T17:31:09.639159862Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -9378,6 +9378,25 @@
    "crtsh_cert_count": 1,
    "crtsh_earliest_not_before": "2026-10-23T01:27:57Z",
    "verdict": "existing"
+  },
+  {
+   "domain": "php2shell.co.uk",
+   "label": "php2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "co.uk",
+   "hosted": false,
+   "first_seen": "2026-12-21T17:23:51.471058741Z",
+   "names": [
+    "*.php2shell.co.uk",
+    "php2shell.co.uk"
+   ],
+   "log": "IPng Networks Gouda2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 3.767058741,
+   "registered_at": "2026-10-22T15:03:27.086737Z",
+   "registrar": "GoDaddy.com, LLC.",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
   }
  ]
 }
