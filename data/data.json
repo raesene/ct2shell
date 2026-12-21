@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T09:00:19Z",
+ "generated_at": "2026-12-21T09:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 51469,
-  "last_log_update": "2026-12-21T09:00:09.379339367Z",
+  "total_lag": 455682,
+  "last_log_update": "2026-12-21T09:15:09.664202897Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -9261,6 +9261,25 @@
    "registrar": "GoDaddy.com, LLC",
    "crtsh_cert_count": 0,
    "verdict": "dormant"
+  },
+  {
+   "domain": "null2root.org",
+   "label": "null2root",
+   "matched_suffix": "2root",
+   "public_suffix": "org",
+   "hosted": false,
+   "first_seen": "2026-12-21T09:02:25.363563413Z",
+   "names": [
+    "blog.null2root.org"
+   ],
+   "log": "IPng Networks Gouda2027h1",
+   "issuer": "Let's Encrypt YR2",
+   "detection_delay_sec": 3.570563413,
+   "registered_at": "2001-07-24T06:20:53.62Z",
+   "registrar": "Gabia, Inc.",
+   "crtsh_cert_count": 112,
+   "crtsh_earliest_not_before": "2017-11-17T00:00:00Z",
+   "verdict": "existing"
   }
  ]
 }
