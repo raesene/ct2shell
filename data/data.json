@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T01:30:19Z",
+ "generated_at": "2026-12-22T01:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 8814,
-  "last_log_update": "2026-12-22T01:30:09.632105545Z",
+  "total_lag": 8715,
+  "last_log_update": "2026-12-22T01:45:09.637844225Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -9507,6 +9507,25 @@
    "detection_delay_sec": 1.8218777689999999,
    "registered_at": "2026-10-23T22:25:36Z",
    "registrar": "Cloudflare, Inc.",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
+  },
+  {
+   "domain": "brotli2shell.com",
+   "label": "brotli2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-22T01:36:41.531735235Z",
+   "names": [
+    "*.brotli2shell.com",
+    "brotli2shell.com"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 1.7567352349999998,
+   "registered_at": "2026-10-23T22:43:54Z",
+   "registrar": "NameCheap, Inc.",
    "crtsh_cert_count": 0,
    "verdict": "dormant"
   }
