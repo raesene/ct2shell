@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T14:01:19Z",
+ "generated_at": "2026-12-22T14:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 25287,
-  "last_log_update": "2026-12-22T14:01:09.490449907Z",
+  "total_lag": 16299,
+  "last_log_update": "2026-12-22T14:15:09.649490825Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -9655,6 +9655,24 @@
    "issuer": "Let's Encrypt YR2",
    "detection_delay_sec": 1.561727131,
    "verdict": "unknown"
+  },
+  {
+   "domain": "ssh2shell.com",
+   "label": "ssh2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-22T14:01:09.981006296Z",
+   "names": [
+    "www.ssh2shell.com"
+   ],
+   "log": "Geomys Tuscolo2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 3.988006296,
+   "registered_at": "2026-10-24T13:57:38Z",
+   "registrar": "NameCheap, Inc.",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
   }
  ]
 }
