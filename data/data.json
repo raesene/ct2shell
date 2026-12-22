@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T04:30:19Z",
+ "generated_at": "2026-12-22T04:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 25377,
-  "last_log_update": "2026-12-22T04:30:09.66184Z",
+  "total_lag": 29460,
+  "last_log_update": "2026-12-22T04:45:09.581497136Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -9525,6 +9525,25 @@
    "issuer": "Let's Encrypt YE2",
    "detection_delay_sec": 1.7567352349999998,
    "registered_at": "2026-10-23T22:43:54Z",
+   "registrar": "NameCheap, Inc.",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
+  },
+  {
+   "domain": "http2shell.com",
+   "label": "http2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-22T04:40:03.634282988Z",
+   "names": [
+    "*.http2shell.com",
+    "http2shell.com"
+   ],
+   "log": "Google ParcelYard2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 3.141282988,
+   "registered_at": "2026-10-23T22:33:47Z",
    "registrar": "NameCheap, Inc.",
    "crtsh_cert_count": 0,
    "verdict": "dormant"
