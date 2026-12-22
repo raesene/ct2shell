@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T10:31:19Z",
+ "generated_at": "2026-12-22T10:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 571414,
-  "last_log_update": "2026-12-22T10:31:09.612962451Z",
+  "total_lag": 208945,
+  "last_log_update": "2026-12-22T10:45:09.652597605Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -9602,6 +9602,24 @@
    "crtsh_cert_count": 38,
    "crtsh_earliest_not_before": "2024-03-26T21:12:52Z",
    "verdict": "existing"
+  },
+  {
+   "domain": "cuck2shell.com",
+   "label": "cuck2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-22T10:33:27.239228617Z",
+   "names": [
+    "*.cuck2shell.com",
+    "cuck2shell.com"
+   ],
+   "log": "Google PlumbersArms2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 4.539228617,
+   "registered_at": "2026-12-22T10:26:34Z",
+   "registrar": "NameCheap, Inc.",
+   "verdict": "new"
   }
  ]
 }
