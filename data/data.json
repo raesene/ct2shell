@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T14:15:19Z",
+ "generated_at": "2026-12-22T14:30:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 16299,
-  "last_log_update": "2026-12-22T14:15:09.649490825Z",
+  "total_lag": 562638,
+  "last_log_update": "2026-12-22T14:30:09.653916836Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -9673,6 +9673,23 @@
    "registrar": "NameCheap, Inc.",
    "crtsh_cert_count": 0,
    "verdict": "dormant"
+  },
+  {
+   "domain": "261024shell.pages.dev",
+   "label": "261024shell",
+   "matched_suffix": "4shell",
+   "public_suffix": "pages.dev",
+   "hosted": true,
+   "first_seen": "2026-12-22T14:17:55.517605119Z",
+   "names": [
+    "*.261024shell.pages.dev",
+    "261024shell.pages.dev"
+   ],
+   "log": "IPng Networks Halloumi2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 4.555605119,
+   "crtsh_cert_count": 0,
+   "verdict": "likely_new"
   }
  ]
 }
