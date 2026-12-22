@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T11:00:19Z",
+ "generated_at": "2026-12-22T11:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 17473,
-  "last_log_update": "2026-12-22T11:00:09.638408714Z",
+  "total_lag": 7569,
+  "last_log_update": "2026-12-22T11:15:09.61579757Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -9620,6 +9620,23 @@
    "registered_at": "2026-12-22T10:26:34Z",
    "registrar": "NameCheap, Inc.",
    "verdict": "new"
+  },
+  {
+   "domain": "cuck2shell.pages.dev",
+   "label": "cuck2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "pages.dev",
+   "hosted": true,
+   "first_seen": "2026-12-22T11:01:41.974074914Z",
+   "names": [
+    "*.cuck2shell.pages.dev",
+    "cuck2shell.pages.dev"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 1.499074914,
+   "crtsh_cert_count": 0,
+   "verdict": "likely_new"
   }
  ]
 }
