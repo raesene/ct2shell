@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T20:00:19Z",
+ "generated_at": "2026-12-22T20:16:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 4740,
-  "last_log_update": "2026-12-22T20:00:09.643618766Z",
+  "total_lag": 20972,
+  "last_log_update": "2026-12-22T20:16:09.653586253Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -9759,6 +9759,64 @@
    "issuer": "Google Trust Services WR1",
    "detection_delay_sec": 1.500971806,
    "registered_at": "2026-10-24T17:00:56Z",
+   "registrar": "Cloudflare, Inc.",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
+  },
+  {
+   "domain": "terminal2shell.com",
+   "label": "terminal2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-22T20:05:52.21918321Z",
+   "names": [
+    "*.terminal2shell.com",
+    "terminal2shell.com"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 1.68118321,
+   "registered_at": "2026-10-24T20:37:32Z",
+   "registrar": "Cloudflare, Inc.",
+   "verdict": "existing",
+   "bulk_group_size": 3,
+   "bulk_registrar": "Cloudflare, Inc."
+  },
+  {
+   "domain": "sh2shell.com",
+   "label": "sh2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-22T20:07:50.907839322Z",
+   "names": [
+    "*.sh2shell.com",
+    "sh2shell.com"
+   ],
+   "log": "IPng Networks Gouda2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 4.113839322,
+   "registered_at": "2026-10-24T20:33:31Z",
+   "registrar": "Cloudflare, Inc.",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
+  },
+  {
+   "domain": "zsh2shell.com",
+   "label": "zsh2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-22T20:08:08.969627872Z",
+   "names": [
+    "*.zsh2shell.com",
+    "zsh2shell.com"
+   ],
+   "log": "Google PlumbersArms2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 3.025627872,
+   "registered_at": "2026-10-24T20:34:43Z",
    "registrar": "Cloudflare, Inc.",
    "crtsh_cert_count": 0,
    "verdict": "dormant"
