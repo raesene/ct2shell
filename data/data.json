@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T17:45:19Z",
+ "generated_at": "2026-12-22T18:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 122675,
-  "last_log_update": "2026-12-22T17:45:09.642033939Z",
+  "total_lag": 27558,
+  "last_log_update": "2026-12-22T18:00:09.569423165Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -9690,6 +9690,60 @@
    "detection_delay_sec": 4.555605119,
    "crtsh_cert_count": 0,
    "verdict": "likely_new"
+  },
+  {
+   "domain": "anything2shell.pages.dev",
+   "label": "anything2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "pages.dev",
+   "hosted": true,
+   "first_seen": "2026-12-22T17:51:55.152129944Z",
+   "names": [
+    "*.anything2shell.pages.dev",
+    "anything2shell.pages.dev"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 2.415129944,
+   "crtsh_cert_count": 0,
+   "verdict": "likely_new"
+  },
+  {
+   "domain": "anything2shell.sh",
+   "label": "anything2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "sh",
+   "hosted": false,
+   "first_seen": "2026-12-22T17:55:36.691186066Z",
+   "names": [
+    "*.anything2shell.sh",
+    "anything2shell.sh"
+   ],
+   "log": "Google ParcelYard2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 2.267186066,
+   "verdict": "bulk",
+   "base_verdict": "unknown",
+   "bulk_group_size": 3
+  },
+  {
+   "domain": "anything2shell.nl",
+   "label": "anything2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "nl",
+   "hosted": false,
+   "first_seen": "2026-12-22T17:56:57.649235923Z",
+   "names": [
+    "*.anything2shell.nl",
+    "anything2shell.nl"
+   ],
+   "log": "IPng Networks Halloumi2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 4.724235923,
+   "registered_at": "2026-10-24T17:46:03Z",
+   "registrar": "NAMECHEAP, INC.",
+   "verdict": "existing",
+   "bulk_group_size": 3
   }
  ]
 }
