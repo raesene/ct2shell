@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T13:30:19Z",
+ "generated_at": "2026-12-22T13:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 589909,
-  "last_log_update": "2026-12-22T13:30:09.590187219Z",
+  "total_lag": 194347,
+  "last_log_update": "2026-12-22T13:45:19.624892875Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -9637,6 +9637,24 @@
    "detection_delay_sec": 1.499074914,
    "crtsh_cert_count": 0,
    "verdict": "likely_new"
+  },
+  {
+   "domain": "soil2root.co.za",
+   "label": "soil2root",
+   "matched_suffix": "2root",
+   "public_suffix": "co.za",
+   "hosted": false,
+   "first_seen": "2026-12-22T13:34:50.748727131Z",
+   "names": [
+    "clientzone.soil2root.co.za",
+    "files.soil2root.co.za",
+    "www.clientzone.soil2root.co.za",
+    "www.files.soil2root.co.za"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Let's Encrypt YR2",
+   "detection_delay_sec": 1.561727131,
+   "verdict": "unknown"
   }
  ]
 }
