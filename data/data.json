@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T11:30:19Z",
+ "generated_at": "2026-12-23T11:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 672284,
-  "last_log_update": "2026-12-23T11:30:09.556940517Z",
+  "total_lag": 325460,
+  "last_log_update": "2026-12-23T11:45:09.640083766Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -9926,6 +9926,26 @@
    "detection_delay_sec": 2.704264776,
    "crtsh_cert_count": 2,
    "crtsh_earliest_not_before": "2026-07-24T00:25:18Z",
+   "verdict": "existing"
+  },
+  {
+   "domain": "react2shell.biz.id",
+   "label": "react2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "biz.id",
+   "hosted": false,
+   "first_seen": "2026-12-23T11:34:19.956740985Z",
+   "names": [
+    "*.react2shell.biz.id",
+    "react2shell.biz.id"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Google Trust Services WE6",
+   "detection_delay_sec": 1.5777409850000002,
+   "registered_at": "2026-06-29T02:46:09Z",
+   "registrar": "PT Jagoan Hosting Indonesia",
+   "crtsh_cert_count": 4,
+   "crtsh_earliest_not_before": "2026-06-29T02:21:07Z",
    "verdict": "existing"
   }
  ]
