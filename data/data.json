@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T18:15:19Z",
+ "generated_at": "2026-12-23T18:31:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 63,
-  "total_lag": 42076,
-  "last_log_update": "2026-12-23T18:15:09.658298239Z",
+  "total_lag": 671517,
+  "last_log_update": "2026-12-23T18:31:09.64891842Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -10019,6 +10019,22 @@
    "crtsh_cert_count": 23,
    "crtsh_earliest_not_before": "2020-09-05T08:31:14Z",
    "verdict": "existing"
+  },
+  {
+   "domain": "php2shell.workers.dev",
+   "label": "php2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "workers.dev",
+   "hosted": true,
+   "first_seen": "2026-12-23T18:13:22.894722273Z",
+   "names": [
+    "*.php2shell.workers.dev",
+    "php2shell.workers.dev"
+   ],
+   "log": "Geomys Tuscolo2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 1.302722273,
+   "verdict": "unknown"
   }
  ]
 }
