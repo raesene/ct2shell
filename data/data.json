@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:01:19Z",
+ "generated_at": "2026-12-23T16:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 6136,
-  "last_log_update": "2026-12-23T16:01:09.618141308Z",
+  "total_lag": 12076,
+  "last_log_update": "2026-12-23T16:15:09.660304408Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -9985,6 +9985,22 @@
    "registrar": "Cloudflare, Inc.",
    "crtsh_cert_count": 0,
    "verdict": "dormant"
+  },
+  {
+   "domain": "php2shell.tr",
+   "label": "php2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "tr",
+   "hosted": false,
+   "first_seen": "2026-12-23T16:12:10.12471713Z",
+   "names": [
+    "php2shell.tr"
+   ],
+   "log": "Google PlumbersArms2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 2.89171713,
+   "crtsh_cert_count": 0,
+   "verdict": "likely_new"
   }
  ]
 }
