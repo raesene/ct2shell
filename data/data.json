@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T19:30:19Z",
+ "generated_at": "2026-12-23T19:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 63,
-  "total_lag": 696811,
-  "last_log_update": "2026-12-23T19:30:09.647569825Z",
+  "total_lag": 303064,
+  "last_log_update": "2026-12-23T19:45:09.654952861Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -10035,6 +10035,24 @@
    "issuer": "Let's Encrypt YE2",
    "detection_delay_sec": 1.302722273,
    "verdict": "unknown"
+  },
+  {
+   "domain": "http2shell.org",
+   "label": "http2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "org",
+   "hosted": false,
+   "first_seen": "2026-12-23T19:22:33.101594047Z",
+   "names": [
+    "http2shell.org",
+    "www.http2shell.org"
+   ],
+   "log": "Geomys Tuscolo2027h1",
+   "issuer": "Let's Encrypt YR1",
+   "detection_delay_sec": 1.109594047,
+   "registered_at": "2026-10-24T20:05:03.421Z",
+   "registrar": "Spaceship, Inc.",
+   "verdict": "existing"
   }
  ]
 }
