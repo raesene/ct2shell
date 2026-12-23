@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T00:30:19Z",
+ "generated_at": "2026-12-23T00:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 713145,
-  "last_log_update": "2026-12-23T00:30:09.612293592Z",
+  "total_lag": 445499,
+  "last_log_update": "2026-12-23T00:45:09.422125624Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -9820,6 +9820,25 @@
    "registrar": "Cloudflare, Inc.",
    "crtsh_cert_count": 0,
    "verdict": "dormant"
+  },
+  {
+   "domain": "xss2shell.com",
+   "label": "xss2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-23T00:39:43.541305941Z",
+   "names": [
+    "www.xss2shell.com"
+   ],
+   "log": "DigiCert Sphinx2027h2",
+   "issuer": "GoDaddy.com GoDaddy TLS Intermediate CA DV - R1v1",
+   "detection_delay_sec": 1.588305941,
+   "registered_at": "2026-07-27T20:31:13Z",
+   "registrar": "GoDaddy.com, LLC",
+   "crtsh_cert_count": 2,
+   "crtsh_earliest_not_before": "2026-07-28T00:38:10Z",
+   "verdict": "existing"
   }
  ]
 }
