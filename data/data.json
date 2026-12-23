@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T02:30:19Z",
+ "generated_at": "2026-12-23T02:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 693275,
-  "last_log_update": "2026-12-23T02:30:09.595504064Z",
+  "total_lag": 651830,
+  "last_log_update": "2026-12-23T02:45:09.607573567Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -9838,6 +9838,24 @@
    "registrar": "GoDaddy.com, LLC",
    "crtsh_cert_count": 2,
    "crtsh_earliest_not_before": "2026-07-28T00:38:10Z",
+   "verdict": "existing"
+  },
+  {
+   "domain": "linux2shell.com",
+   "label": "linux2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-23T02:26:34.718088256Z",
+   "names": [
+    "*.linux2shell.com",
+    "linux2shell.com"
+   ],
+   "log": "DigiCert Wyvern2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 1.7690882559999999,
+   "registered_at": "2026-10-25T01:29:26Z",
+   "registrar": "Cloudflare, Inc.",
    "verdict": "existing"
   }
  ]
