@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T09:15:19Z",
+ "generated_at": "2026-12-23T09:30:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 10755,
-  "last_log_update": "2026-12-23T09:15:09.659770972Z",
+  "total_lag": 695089,
+  "last_log_update": "2026-12-23T09:30:09.660929183Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -9910,6 +9910,23 @@
    "registered_at": "2026-12-23T08:20:49.05Z",
    "registrar": "Gandi SAS",
    "verdict": "new"
+  },
+  {
+   "domain": "stage2shell.ph",
+   "label": "stage2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "ph",
+   "hosted": false,
+   "first_seen": "2026-12-23T09:16:01.782264776Z",
+   "names": [
+    "stage2shell.ph"
+   ],
+   "log": "Google ParcelYard2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 2.704264776,
+   "crtsh_cert_count": 2,
+   "crtsh_earliest_not_before": "2026-07-24T00:25:18Z",
+   "verdict": "existing"
   }
  ]
 }
