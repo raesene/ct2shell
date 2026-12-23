@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T14:15:19Z",
+ "generated_at": "2026-12-23T14:30:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 7016,
-  "last_log_update": "2026-12-23T14:15:09.645939707Z",
+  "total_lag": 634012,
+  "last_log_update": "2026-12-23T14:30:09.638872737Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -9947,6 +9947,44 @@
    "crtsh_cert_count": 4,
    "crtsh_earliest_not_before": "2026-06-29T02:21:07Z",
    "verdict": "existing"
+  },
+  {
+   "domain": "torry2shell.com",
+   "label": "torry2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-23T14:20:47.187924376Z",
+   "names": [
+    "*.torry2shell.com",
+    "torry2shell.com"
+   ],
+   "log": "Geomys Tuscolo2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 1.194924376,
+   "registered_at": "2026-10-25T11:15:19Z",
+   "registrar": "Cloudflare, Inc.",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
+  },
+  {
+   "domain": "bun2shell.com",
+   "label": "bun2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-23T14:26:46.314176364Z",
+   "names": [
+    "*.bun2shell.com",
+    "bun2shell.com"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 1.539176364,
+   "registered_at": "2026-10-25T14:59:35Z",
+   "registrar": "Cloudflare, Inc.",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
   }
  ]
 }
