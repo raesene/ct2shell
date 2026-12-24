@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T02:45:19Z",
+ "generated_at": "2026-12-24T03:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 63,
-  "total_lag": 21322,
-  "last_log_update": "2026-12-24T02:45:09.614020029Z",
+  "total_lag": 14189,
+  "last_log_update": "2026-12-24T03:00:09.617865625Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -10162,6 +10162,23 @@
    "registered_at": "2026-10-26T00:05:39.778Z",
    "registrar": "CloudFlare, Inc.",
    "verdict": "existing"
+  },
+  {
+   "domain": "t4shell.workers.dev",
+   "label": "t4shell",
+   "matched_suffix": "4shell",
+   "public_suffix": "workers.dev",
+   "hosted": true,
+   "first_seen": "2026-12-24T02:46:05.679125076Z",
+   "names": [
+    "*.t4shell.workers.dev",
+    "t4shell.workers.dev"
+   ],
+   "log": "IPng Networks Halloumi2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 1.9511250759999998,
+   "crtsh_cert_count": 0,
+   "verdict": "likely_new"
   }
  ]
 }
