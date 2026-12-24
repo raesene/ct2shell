@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T09:15:19Z",
+ "generated_at": "2026-12-24T09:30:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 63,
-  "total_lag": 24773,
-  "last_log_update": "2026-12-24T09:15:09.611610061Z",
+  "total_lag": 474785,
+  "last_log_update": "2026-12-24T09:30:09.615237747Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -10195,6 +10195,24 @@
    "issuer": "Let's Encrypt YR2",
    "detection_delay_sec": 1.669111408,
    "verdict": "unknown"
+  },
+  {
+   "domain": "updatephp2shell.online",
+   "label": "updatephp2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "online",
+   "hosted": false,
+   "first_seen": "2026-12-24T09:13:17.679653022Z",
+   "names": [
+    "*.updatephp2shell.online",
+    "updatephp2shell.online"
+   ],
+   "log": "DigiCert Wyvern2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 2.063653022,
+   "registered_at": "2026-10-26T05:03:20.921Z",
+   "registrar": "NameSilo, LLC",
+   "verdict": "existing"
   }
  ]
 }
