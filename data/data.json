@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T00:16:19Z",
+ "generated_at": "2026-12-24T00:30:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 63,
-  "total_lag": 4180,
-  "last_log_update": "2026-12-24T00:16:19.646899904Z",
+  "total_lag": 441101,
+  "last_log_update": "2026-12-24T00:30:09.417123232Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -10109,6 +10109,24 @@
    "registrar": "Cloudflare, Inc.",
    "crtsh_cert_count": 0,
    "verdict": "dormant"
+  },
+  {
+   "domain": "linux2shell.org",
+   "label": "linux2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "org",
+   "hosted": false,
+   "first_seen": "2026-12-24T00:16:12.464005083Z",
+   "names": [
+    "*.linux2shell.org",
+    "linux2shell.org"
+   ],
+   "log": "IPng Networks Halloumi2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 6.762005083,
+   "registered_at": "2026-10-26T00:04:34.081Z",
+   "registrar": "Cloudflare, Inc.",
+   "verdict": "existing"
   }
  ]
 }
