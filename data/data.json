@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T15:30:21Z",
+ "generated_at": "2026-12-24T15:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 63,
-  "total_lag": 591159,
-  "last_log_update": "2026-12-24T15:30:19.648433051Z",
+  "total_lag": 164609,
+  "last_log_update": "2026-12-24T15:45:09.64978157Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -10213,6 +10213,24 @@
    "registered_at": "2026-10-26T05:03:20.921Z",
    "registrar": "NameSilo, LLC",
    "verdict": "existing"
+  },
+  {
+   "domain": "vodka2shell.com",
+   "label": "vodka2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-24T15:39:45.592025732Z",
+   "names": [
+    "*.vodka2shell.com",
+    "vodka2shell.com"
+   ],
+   "log": "Google PlumbersArms2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 3.388025732,
+   "registered_at": "2026-12-24T15:34:57Z",
+   "registrar": "Porkbun LLC",
+   "verdict": "new"
   }
  ]
 }
