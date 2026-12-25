@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T05:30:19Z",
+ "generated_at": "2026-12-25T05:46:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 64,
-  "total_lag": 496530,
-  "last_log_update": "2026-12-25T05:30:09.64025075Z",
+  "total_lag": 82167,
+  "last_log_update": "2026-12-25T05:46:09.638837631Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -10231,6 +10231,25 @@
    "registered_at": "2026-12-24T15:34:57Z",
    "registrar": "Porkbun LLC",
    "verdict": "new"
+  },
+  {
+   "domain": "l2root.xyz",
+   "label": "l2root",
+   "matched_suffix": "2root",
+   "public_suffix": "xyz",
+   "hosted": false,
+   "first_seen": "2026-12-25T05:39:03.267324279Z",
+   "names": [
+    "l2root.xyz"
+   ],
+   "log": "IPng Networks Halloumi2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 2.652324279,
+   "registered_at": "2025-11-23T12:28:37Z",
+   "registrar": "GMO Internet Group, Inc. d/b/a Onamae.com",
+   "crtsh_cert_count": 4,
+   "crtsh_earliest_not_before": "2025-11-23T16:25:34Z",
+   "verdict": "existing"
   }
  ]
 }
