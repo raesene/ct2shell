@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T08:30:19Z",
+ "generated_at": "2026-12-25T08:45:20Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 602355,
-  "last_log_update": "2026-12-25T08:30:09.633990611Z",
+  "total_lag": 265644,
+  "last_log_update": "2026-12-25T08:45:19.56836942Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -10269,6 +10269,23 @@
    "registrar": "Cloudflare, Inc.",
    "crtsh_cert_count": 33,
    "crtsh_earliest_not_before": "2024-05-23T00:00:00Z",
+   "verdict": "existing"
+  },
+  {
+   "domain": "84root.org.ph",
+   "label": "84root",
+   "matched_suffix": "4root",
+   "public_suffix": "org.ph",
+   "hosted": false,
+   "first_seen": "2026-12-25T08:41:28.59112011Z",
+   "names": [
+    "84root.org.ph"
+   ],
+   "log": "Google PlumbersArms2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 4.75612011,
+   "crtsh_cert_count": 1,
+   "crtsh_earliest_not_before": "2026-07-24T11:02:11Z",
    "verdict": "existing"
   }
  ]
