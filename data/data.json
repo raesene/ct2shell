@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:30:19Z",
+ "generated_at": "2026-12-25T14:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 568232,
-  "last_log_update": "2026-12-25T14:30:09.61713247Z",
+  "total_lag": 167309,
+  "last_log_update": "2026-12-25T14:45:09.602398495Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -10412,6 +10412,25 @@
    "registered_at": "2026-10-26T10:16:23Z",
    "registrar": "TuringSign Inc. d/b/a Cosmotown",
    "verdict": "existing"
+  },
+  {
+   "domain": "broccolli2shell.com",
+   "label": "broccolli2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-25T14:32:41.20334156Z",
+   "names": [
+    "*.broccolli2shell.com",
+    "broccolli2shell.com"
+   ],
+   "log": "Google PlumbersArms2027h1",
+   "issuer": "Let's Encrypt YR1",
+   "detection_delay_sec": 3.29134156,
+   "registered_at": "2026-10-26T10:16:23Z",
+   "registrar": "TuringSign Inc. d/b/a Cosmotown",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
   }
  ]
 }
