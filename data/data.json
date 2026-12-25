@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T08:45:20Z",
+ "generated_at": "2026-12-25T09:01:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 265644,
-  "last_log_update": "2026-12-25T08:45:19.56836942Z",
+  "total_lag": 8753,
+  "last_log_update": "2026-12-25T09:01:09.645299559Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -10287,6 +10287,42 @@
    "crtsh_cert_count": 1,
    "crtsh_earliest_not_before": "2026-07-24T11:02:11Z",
    "verdict": "existing"
+  },
+  {
+   "domain": "llm2shell.pages.dev",
+   "label": "llm2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "pages.dev",
+   "hosted": true,
+   "first_seen": "2026-12-25T08:47:55.626915463Z",
+   "names": [
+    "*.llm2shell.pages.dev",
+    "llm2shell.pages.dev"
+   ],
+   "log": "IPng Networks Halloumi2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 3.687915463,
+   "crtsh_cert_count": 0,
+   "verdict": "likely_new"
+  },
+  {
+   "domain": "llm2shell.com",
+   "label": "llm2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-25T08:50:40.569998197Z",
+   "names": [
+    "*.llm2shell.com",
+    "llm2shell.com"
+   ],
+   "log": "IPng Networks Gouda2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 2.276998197,
+   "registered_at": "2026-10-22T08:45:06Z",
+   "registrar": "NameCheap, Inc.",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
   }
  ]
 }
