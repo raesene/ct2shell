@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T15:45:19Z",
+ "generated_at": "2026-12-25T16:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 349303,
-  "last_log_update": "2026-12-25T15:45:09.628528114Z",
+  "total_lag": 12332,
+  "last_log_update": "2026-12-25T16:00:09.657489312Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -10431,6 +10431,26 @@
    "registrar": "TuringSign Inc. d/b/a Cosmotown",
    "crtsh_cert_count": 0,
    "verdict": "dormant"
+  },
+  {
+   "domain": "i2root.com",
+   "label": "i2root",
+   "matched_suffix": "2root",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-25T15:52:44.45457758Z",
+   "names": [
+    "i2root.com",
+    "www.i2root.com"
+   ],
+   "log": "DigiCert Wyvern2027h1",
+   "issuer": "Google Trust Services WR1",
+   "detection_delay_sec": 1.72857758,
+   "registered_at": "2022-12-09T18:36:46Z",
+   "registrar": "Squarespace Domains II LLC",
+   "crtsh_cert_count": 28,
+   "crtsh_earliest_not_before": "2022-12-11T17:08:51Z",
+   "verdict": "existing"
   }
  ]
 }
