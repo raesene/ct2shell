@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T18:46:19Z",
+ "generated_at": "2026-12-25T19:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 314441,
-  "last_log_update": "2026-12-25T18:46:09.654085745Z",
+  "total_lag": 8414,
+  "last_log_update": "2026-12-25T19:00:09.648381776Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -10451,6 +10451,24 @@
    "crtsh_cert_count": 28,
    "crtsh_earliest_not_before": "2022-12-11T17:08:51Z",
    "verdict": "existing"
+  },
+  {
+   "domain": "fud2shell.com",
+   "label": "fud2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-25T18:51:32.237690221Z",
+   "names": [
+    "*.fud2shell.com",
+    "fud2shell.com"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 1.334690221,
+   "registered_at": "2026-12-25T18:45:48Z",
+   "registrar": "Porkbun LLC",
+   "verdict": "new"
   }
  ]
 }
