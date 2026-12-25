@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:30:19Z",
+ "generated_at": "2026-12-25T06:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -7,9 +7,9 @@
   "4root"
  ],
  "monitor": {
-  "active_logs": 63,
-  "total_lag": 693219,
-  "last_log_update": "2026-12-25T06:30:09.653712943Z",
+  "active_logs": 65,
+  "total_lag": 403700,
+  "last_log_update": "2026-12-25T06:45:09.664116211Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -10249,6 +10249,26 @@
    "registrar": "GMO Internet Group, Inc. d/b/a Onamae.com",
    "crtsh_cert_count": 4,
    "crtsh_earliest_not_before": "2025-11-23T16:25:34Z",
+   "verdict": "existing"
+  },
+  {
+   "domain": "k8s2root.com",
+   "label": "k8s2root",
+   "matched_suffix": "2root",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-25T06:40:32.183560215Z",
+   "names": [
+    "*.k8s2root.com",
+    "k8s2root.com"
+   ],
+   "log": "Geomys Tuscolo2027h1",
+   "issuer": "Google Trust Services WE6",
+   "detection_delay_sec": 1.391560215,
+   "registered_at": "2024-05-23T12:39:52Z",
+   "registrar": "Cloudflare, Inc.",
+   "crtsh_cert_count": 33,
+   "crtsh_earliest_not_before": "2024-05-23T00:00:00Z",
    "verdict": "existing"
   }
  ]
