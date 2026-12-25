@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T10:45:19Z",
+ "generated_at": "2026-12-25T11:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 289889,
-  "last_log_update": "2026-12-25T10:45:09.642114821Z",
+  "total_lag": 8369,
+  "last_log_update": "2026-12-25T11:00:09.63647325Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -10358,6 +10358,42 @@
    "registered_at": "2026-12-25T10:39:47Z",
    "registrar": "Cloudflare, Inc.",
    "verdict": "new"
+  },
+  {
+   "domain": "agent2shell.com",
+   "label": "agent2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-25T10:49:18.503933727Z",
+   "names": [
+    "agent2shell.com"
+   ],
+   "log": "Google ParcelYard2027h1",
+   "issuer": "Google Trust Services WR1",
+   "detection_delay_sec": 3.992933727,
+   "registered_at": "2026-10-22T08:45:05Z",
+   "registrar": "NameCheap, Inc.",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
+  },
+  {
+   "domain": "agent2shell.pages.dev",
+   "label": "agent2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "pages.dev",
+   "hosted": true,
+   "first_seen": "2026-12-25T10:51:46.491289295Z",
+   "names": [
+    "*.agent2shell.pages.dev",
+    "agent2shell.pages.dev"
+   ],
+   "log": "IPng Networks Gouda2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 0.698289295,
+   "verdict": "bulk",
+   "base_verdict": "unknown",
+   "bulk_group_size": 3
   }
  ]
 }
