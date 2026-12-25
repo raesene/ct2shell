@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T20:00:19Z",
+ "generated_at": "2026-12-25T20:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 7993,
-  "last_log_update": "2026-12-25T20:00:09.316301969Z",
+  "total_lag": 28009,
+  "last_log_update": "2026-12-25T20:15:19.528555295Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -10469,6 +10469,23 @@
    "registered_at": "2026-12-25T18:45:48Z",
    "registrar": "Porkbun LLC",
    "verdict": "new"
+  },
+  {
+   "domain": "s4root.ph",
+   "label": "s4root",
+   "matched_suffix": "4root",
+   "public_suffix": "ph",
+   "hosted": false,
+   "first_seen": "2026-12-25T20:00:49.250359387Z",
+   "names": [
+    "s4root.ph"
+   ],
+   "log": "Geomys Tuscolo2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 2.655359387,
+   "crtsh_cert_count": 2,
+   "crtsh_earliest_not_before": "2026-07-14T11:35:22Z",
+   "verdict": "existing"
   }
  ]
 }
