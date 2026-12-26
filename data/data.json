@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T18:00:19Z",
+ "generated_at": "2026-12-26T18:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 33078,
-  "last_log_update": "2026-12-26T18:00:09.646898032Z",
+  "total_lag": 14108,
+  "last_log_update": "2026-12-26T18:15:09.652368224Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -10522,6 +10522,23 @@
    "registrar": "Hetzner Online GmbH",
    "crtsh_cert_count": 0,
    "verdict": "dormant"
+  },
+  {
+   "domain": "wiz2shell.com",
+   "label": "wiz2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-26T18:00:21.497651906Z",
+   "names": [
+    "wiz2shell.com"
+   ],
+   "log": "Google PlumbersArms2027h1",
+   "issuer": "Let's Encrypt YR1",
+   "detection_delay_sec": 4.659651906,
+   "registered_at": "2026-10-28T16:11:55Z",
+   "registrar": "Squarespace Domains LLC",
+   "verdict": "existing"
   }
  ]
 }
