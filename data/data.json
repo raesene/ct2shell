@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T06:15:19Z",
+ "generated_at": "2026-12-27T06:30:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 35369,
-  "last_log_update": "2026-12-27T06:15:09.659834798Z",
+  "total_lag": 590184,
+  "last_log_update": "2026-12-27T06:30:09.652935264Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
