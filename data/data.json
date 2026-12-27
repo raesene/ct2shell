@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T09:30:19Z",
+ "generated_at": "2026-12-27T09:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 690186,
-  "last_log_update": "2026-12-27T09:30:09.665381797Z",
+  "total_lag": 297061,
+  "last_log_update": "2026-12-27T09:45:09.538589367Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -10568,6 +10568,23 @@
    "log": "Google ParcelYard2027h1",
    "issuer": "Let's Encrypt YR1",
    "detection_delay_sec": 2.6165517659999997,
+   "crtsh_cert_count": 0,
+   "verdict": "likely_new"
+  },
+  {
+   "domain": "instander4root.workers.dev",
+   "label": "instander4root",
+   "matched_suffix": "4root",
+   "public_suffix": "workers.dev",
+   "hosted": true,
+   "first_seen": "2026-12-27T09:25:50.039733418Z",
+   "names": [
+    "*.instander4root.workers.dev",
+    "instander4root.workers.dev"
+   ],
+   "log": "DigiCert Wyvern2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 2.907733418,
    "crtsh_cert_count": 0,
    "verdict": "likely_new"
   }
