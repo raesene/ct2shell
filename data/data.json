@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T12:00:19Z",
+ "generated_at": "2026-12-28T12:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 22518,
-  "last_log_update": "2026-12-28T12:00:09.663264409Z",
+  "total_lag": 22089,
+  "last_log_update": "2026-12-28T12:15:09.658787922Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -10642,6 +10642,42 @@
    "registrar": "Namecheap, Inc.",
    "crtsh_cert_count": 0,
    "verdict": "dormant"
+  },
+  {
+   "domain": "something2shell.com",
+   "label": "something2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-28T12:02:53.595706588Z",
+   "names": [
+    "something2shell.com"
+   ],
+   "log": "DigiCert Sphinx2027h2",
+   "issuer": "Amazon Amazon RSA 2048 S19",
+   "detection_delay_sec": 1.703706588,
+   "registered_at": "2026-12-28T11:38:23Z",
+   "registrar": "Amazon Registrar, Inc.",
+   "verdict": "new"
+  },
+  {
+   "domain": "fruit2root.com",
+   "label": "fruit2root",
+   "matched_suffix": "2root",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-28T12:09:23.817862111Z",
+   "names": [
+    "www.fruit2root.com"
+   ],
+   "log": "DigiCert Wyvern2027h1",
+   "issuer": "Let's Encrypt YR1",
+   "detection_delay_sec": 3.466862111,
+   "registered_at": "2026-09-01T01:43:18Z",
+   "registrar": "Squarespace Domains LLC",
+   "crtsh_cert_count": 8,
+   "crtsh_earliest_not_before": "2023-03-16T21:42:53Z",
+   "verdict": "existing"
   }
  ]
 }
