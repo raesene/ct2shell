@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T00:30:19Z",
+ "generated_at": "2026-12-29T00:46:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 676844,
-  "last_log_update": "2026-12-29T00:30:09.590162772Z",
+  "total_lag": 298091,
+  "last_log_update": "2026-12-29T00:46:09.626583961Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -10734,6 +10734,26 @@
    "registrar": "IONOS SE",
    "crtsh_cert_count": 0,
    "verdict": "dormant"
+  },
+  {
+   "domain": "back2root.com",
+   "label": "back2root",
+   "matched_suffix": "2root",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2026-12-29T00:29:07.235150879Z",
+   "names": [
+    "*.back2root.com",
+    "back2root.com"
+   ],
+   "log": "IPng Networks Halloumi2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 2.791150879,
+   "registered_at": "2017-03-25T18:22:34Z",
+   "registrar": "TurnCommerce, Inc. DBA NameBright.com",
+   "crtsh_cert_count": 8,
+   "crtsh_earliest_not_before": "2025-07-01T02:41:52Z",
+   "verdict": "existing"
   }
  ]
 }
