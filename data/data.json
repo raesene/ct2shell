@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T17:30:19Z",
+ "generated_at": "2026-12-29T17:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 747982,
-  "last_log_update": "2026-12-29T17:30:09.652404602Z",
+  "total_lag": 254765,
+  "last_log_update": "2026-12-29T17:45:09.663091344Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -10790,6 +10790,25 @@
    "crtsh_cert_count": 103,
    "crtsh_earliest_not_before": "2018-08-27T00:00:00Z",
    "verdict": "existing"
+  },
+  {
+   "domain": "php2shell.link",
+   "label": "php2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "link",
+   "hosted": false,
+   "first_seen": "2026-12-29T17:34:53.827982694Z",
+   "names": [
+    "php2shell.link",
+    "www.php2shell.link"
+   ],
+   "log": "Geomys Tuscolo2027h1",
+   "issuer": "Let's Encrypt YR1",
+   "detection_delay_sec": 2.032982694,
+   "registered_at": "2026-10-21T19:12:17.533Z",
+   "registrar": "Registrar.eu",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
   }
  ]
 }
