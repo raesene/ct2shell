@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T16:31:19Z",
+ "generated_at": "2026-12-29T16:46:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 700782,
-  "last_log_update": "2026-12-29T16:31:09.634371093Z",
+  "total_lag": 296435,
+  "last_log_update": "2026-12-29T16:46:09.632690732Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -10771,6 +10771,25 @@
    "detection_delay_sec": 5.11355165,
    "crtsh_cert_count": 0,
    "verdict": "likely_new"
+  },
+  {
+   "domain": "z4root.xyz",
+   "label": "z4root",
+   "matched_suffix": "4root",
+   "public_suffix": "xyz",
+   "hosted": false,
+   "first_seen": "2026-12-29T16:29:40.386604787Z",
+   "names": [
+    "z4root.xyz"
+   ],
+   "log": "DigiCert Sphinx2027h2",
+   "issuer": "GoDaddy.com GoDaddy TLS Intermediate CA DV - R1v1",
+   "detection_delay_sec": 1.319604787,
+   "registered_at": "2026-06-17T02:06:36Z",
+   "registrar": "GMO Internet Group, Inc. d/b/a Onamae.com",
+   "crtsh_cert_count": 103,
+   "crtsh_earliest_not_before": "2018-08-27T00:00:00Z",
+   "verdict": "existing"
   }
  ]
 }
