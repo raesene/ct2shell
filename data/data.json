@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T12:46:19Z",
+ "generated_at": "2026-12-30T13:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 431068,
-  "last_log_update": "2026-12-30T12:46:09.64640892Z",
+  "total_lag": 69624,
+  "last_log_update": "2026-12-30T13:00:09.614639485Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -10827,6 +10827,24 @@
    "registrar": "OVH SAS",
    "crtsh_cert_count": 22,
    "crtsh_earliest_not_before": "2018-07-22T19:32:46Z",
+   "verdict": "existing"
+  },
+  {
+   "domain": "xss2shell.pages.dev",
+   "label": "xss2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "pages.dev",
+   "hosted": true,
+   "first_seen": "2026-12-30T12:47:36.211745605Z",
+   "names": [
+    "*.xss2shell.pages.dev",
+    "xss2shell.pages.dev"
+   ],
+   "log": "DigiCert Wyvern2027h1",
+   "issuer": "Google Trust Services WE6",
+   "detection_delay_sec": 1.945745605,
+   "crtsh_cert_count": 2,
+   "crtsh_earliest_not_before": "2026-09-03T05:06:40Z",
    "verdict": "existing"
   }
  ]
