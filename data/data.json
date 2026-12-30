@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T02:15:19Z",
+ "generated_at": "2026-12-30T02:30:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 53437,
-  "last_log_update": "2026-12-30T02:15:09.656478989Z",
+  "total_lag": 668006,
+  "last_log_update": "2026-12-30T02:30:09.616217929Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -10809,6 +10809,25 @@
    "registrar": "Registrar.eu",
    "crtsh_cert_count": 0,
    "verdict": "dormant"
+  },
+  {
+   "domain": "4root.pl",
+   "label": "4root",
+   "matched_suffix": "4root",
+   "public_suffix": "pl",
+   "hosted": false,
+   "first_seen": "2026-12-30T02:14:19.077716928Z",
+   "names": [
+    "www.4root.pl"
+   ],
+   "log": "Geomys Tuscolo2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 3.482716928,
+   "registered_at": "2023-10-24T09:32:29Z",
+   "registrar": "OVH SAS",
+   "crtsh_cert_count": 22,
+   "crtsh_earliest_not_before": "2018-07-22T19:32:46Z",
+   "verdict": "existing"
   }
  ]
 }
