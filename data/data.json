@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:30:19Z",
+ "generated_at": "2026-12-31T10:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 65,
-  "total_lag": 990727,
-  "last_log_update": "2026-12-31T10:30:09.64110612Z",
+  "total_lag": 489679,
+  "last_log_update": "2026-12-31T10:45:09.64704364Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -10865,6 +10865,24 @@
    "registrar": "CNOBIN INFORMATION TECHNOLOGY LIMITED",
    "crtsh_cert_count": 24,
    "crtsh_earliest_not_before": "2024-10-28T10:42:41Z",
+   "verdict": "existing"
+  },
+  {
+   "domain": "hack2root.now.sh",
+   "label": "hack2root",
+   "matched_suffix": "2root",
+   "public_suffix": "now.sh",
+   "hosted": true,
+   "first_seen": "2026-12-31T10:32:40.21906693Z",
+   "names": [
+    "*.hack2root.now.sh",
+    "hack2root.now.sh"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Google Trust Services WR1",
+   "detection_delay_sec": 2.37506693,
+   "crtsh_cert_count": 41,
+   "crtsh_earliest_not_before": "2019-09-23T04:02:57Z",
    "verdict": "existing"
   }
  ]
