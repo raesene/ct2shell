@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T20:45:19Z",
+ "generated_at": "2027-01-01T21:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 52,
-  "total_lag": 406701,
-  "last_log_update": "2027-01-01T20:45:09.578856249Z",
+  "total_lag": 96975,
+  "last_log_update": "2027-01-01T21:00:09.631680174Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -10978,6 +10978,26 @@
    "registered_at": "2027-01-01T16:40:05Z",
    "registrar": "Cloudflare, Inc.",
    "verdict": "new"
+  },
+  {
+   "domain": "v2root.net",
+   "label": "v2root",
+   "matched_suffix": "2root",
+   "public_suffix": "net",
+   "hosted": false,
+   "first_seen": "2027-01-01T20:42:26.655182298Z",
+   "names": [
+    "*.v2root.net",
+    "v2root.net"
+   ],
+   "log": "Google ParcelYard2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 2.522182298,
+   "registered_at": "2026-05-17T14:44:50Z",
+   "registrar": "PDR Ltd. d/b/a PublicDomainRegistry.com",
+   "crtsh_cert_count": 29,
+   "crtsh_earliest_not_before": "2025-02-05T10:08:45Z",
+   "verdict": "existing"
   }
  ]
 }
