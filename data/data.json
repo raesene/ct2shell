@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T16:30:19Z",
+ "generated_at": "2027-01-01T16:45:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 52,
-  "total_lag": 806777,
-  "last_log_update": "2027-01-01T16:30:09.595489569Z",
+  "total_lag": 355412,
+  "last_log_update": "2027-01-01T16:45:09.612975349Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -10960,6 +10960,24 @@
    "crtsh_cert_count": 7,
    "crtsh_earliest_not_before": "2026-05-10T13:47:59Z",
    "verdict": "existing"
+  },
+  {
+   "domain": "zoho2shell.com",
+   "label": "zoho2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2027-01-01T16:42:15.392449358Z",
+   "names": [
+    "*.zoho2shell.com",
+    "zoho2shell.com"
+   ],
+   "log": "Google ParcelYard2027h1",
+   "issuer": "Let's Encrypt YE2",
+   "detection_delay_sec": 0.920449358,
+   "registered_at": "2027-01-01T16:40:05Z",
+   "registrar": "Cloudflare, Inc.",
+   "verdict": "new"
   }
  ]
 }
