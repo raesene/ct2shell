@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T13:45:19Z",
+ "generated_at": "2027-01-01T14:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 52,
-  "total_lag": 372193,
-  "last_log_update": "2027-01-01T13:45:09.643082326Z",
+  "total_lag": 45141,
+  "last_log_update": "2027-01-01T14:00:09.544482504Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -10940,6 +10940,26 @@
    "registrar": "NameCheap, Inc.",
    "crtsh_cert_count": 0,
    "verdict": "dormant"
+  },
+  {
+   "domain": "boot2root.run",
+   "label": "boot2root",
+   "matched_suffix": "2root",
+   "public_suffix": "run",
+   "hosted": false,
+   "first_seen": "2027-01-01T13:50:08.977579952Z",
+   "names": [
+    "*.boot2root.run",
+    "boot2root.run"
+   ],
+   "log": "Google ParcelYard2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 2.298579952,
+   "registered_at": "2026-05-10T14:17:56.113Z",
+   "registrar": "Cloudflare, Inc",
+   "crtsh_cert_count": 7,
+   "crtsh_earliest_not_before": "2026-05-10T13:47:59Z",
+   "verdict": "existing"
   }
  ]
 }
