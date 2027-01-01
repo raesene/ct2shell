@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T23:15:19Z",
+ "generated_at": "2027-01-01T23:30:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 52,
-  "total_lag": 84430,
-  "last_log_update": "2027-01-01T23:15:09.621004231Z",
+  "total_lag": 714098,
+  "last_log_update": "2027-01-01T23:30:09.655917436Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -10997,6 +10997,25 @@
    "registrar": "PDR Ltd. d/b/a PublicDomainRegistry.com",
    "crtsh_cert_count": 29,
    "crtsh_earliest_not_before": "2025-02-05T10:08:45Z",
+   "verdict": "existing"
+  },
+  {
+   "domain": "wp2shell.com",
+   "label": "wp2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2027-01-01T23:20:56.651600015Z",
+   "names": [
+    "wp2shell.com"
+   ],
+   "log": "DigiCert Sphinx2027h1",
+   "issuer": "Google Trust Services WR1",
+   "detection_delay_sec": 1.350600015,
+   "registered_at": "2026-07-15T06:45:51Z",
+   "registrar": "Key-Systems GmbH",
+   "crtsh_cert_count": 7,
+   "crtsh_earliest_not_before": "2026-07-15T06:05:41Z",
    "verdict": "existing"
   }
  ]
