@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T18:45:19Z",
+ "generated_at": "2027-01-02T19:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 52,
-  "total_lag": 266529,
-  "last_log_update": "2027-01-02T18:45:09.608044762Z",
+  "total_lag": 84127,
+  "last_log_update": "2027-01-02T19:00:09.638694613Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -11089,6 +11089,24 @@
    "crtsh_cert_count": 4,
    "crtsh_earliest_not_before": "2025-06-16T10:59:03Z",
    "verdict": "existing"
+  },
+  {
+   "domain": "php2shell.quest",
+   "label": "php2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "quest",
+   "hosted": false,
+   "first_seen": "2027-01-02T18:43:33.083955642Z",
+   "names": [
+    "www.php2shell.quest"
+   ],
+   "log": "DigiCert Wyvern2027h2",
+   "issuer": "GoDaddy.com GoDaddy TLS Intermediate CA DV - R1v1",
+   "detection_delay_sec": 2.7179556419999997,
+   "registered_at": "2026-10-22T09:39:10Z",
+   "registrar": "GoDaddy.com, LLC",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
   }
  ]
 }
