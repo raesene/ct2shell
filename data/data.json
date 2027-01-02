@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T03:00:19Z",
+ "generated_at": "2027-01-02T03:15:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 52,
-  "total_lag": 98777,
-  "last_log_update": "2027-01-02T03:00:09.509453686Z",
+  "total_lag": 107556,
+  "last_log_update": "2027-01-02T03:15:09.640631852Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -11051,6 +11051,25 @@
    "registered_at": "2027-01-01T05:23:43.649Z",
    "registrar": "GoDaddy.com, LLC",
    "verdict": "new"
+  },
+  {
+   "domain": "goatse2shell.com",
+   "label": "goatse2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2027-01-02T02:57:18.622948723Z",
+   "names": [
+    "*.goatse2shell.com",
+    "goatse2shell.com"
+   ],
+   "log": "Geomys Tuscolo2027h1",
+   "issuer": "Let's Encrypt YE1",
+   "detection_delay_sec": 0.699948723,
+   "registered_at": "2026-11-03T22:24:17Z",
+   "registrar": "Nameslink (Hong Kong) Private Limited",
+   "crtsh_cert_count": 0,
+   "verdict": "dormant"
   }
  ]
 }
