@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T15:45:19Z",
+ "generated_at": "2027-01-02T16:00:19Z",
  "suffixes": [
   "4shell",
   "2shell",
@@ -8,8 +8,8 @@
  ],
  "monitor": {
   "active_logs": 52,
-  "total_lag": 333592,
-  "last_log_update": "2027-01-02T15:45:09.601329962Z",
+  "total_lag": 53410,
+  "last_log_update": "2027-01-02T16:00:09.62401136Z",
   "since": "2026-11-19T09:03:05.65907723Z"
  },
  "records": [
@@ -11070,6 +11070,25 @@
    "registrar": "Nameslink (Hong Kong) Private Limited",
    "crtsh_cert_count": 0,
    "verdict": "dormant"
+  },
+  {
+   "domain": "x2shell.com",
+   "label": "x2shell",
+   "matched_suffix": "2shell",
+   "public_suffix": "com",
+   "hosted": false,
+   "first_seen": "2027-01-02T15:56:09.85138243Z",
+   "names": [
+    "x2shell.com"
+   ],
+   "log": "DigiCert Wyvern2027h2",
+   "issuer": "GoDaddy.com GoDaddy TLS Intermediate CA DV - R1v1",
+   "detection_delay_sec": 3.06638243,
+   "registered_at": "2025-06-15T01:01:37Z",
+   "registrar": "GoDaddy.com, LLC",
+   "crtsh_cert_count": 4,
+   "crtsh_earliest_not_before": "2025-06-16T10:59:03Z",
+   "verdict": "existing"
   }
  ]
 }
